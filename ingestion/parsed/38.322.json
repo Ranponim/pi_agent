@@ -1,0 +1,1243 @@
+{
+  "spec_id": "38.322",
+  "version": "g20",
+  "title": "References",
+  "sections": [
+    {
+      "spec_id": "38.322",
+      "num": "2",
+      "title": "References",
+      "level": 1,
+      "parent_num": null,
+      "full_path": "2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "3",
+      "title": "Definitions, symbols and abbreviations",
+      "level": 1,
+      "parent_num": null,
+      "full_path": "3"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "3.1",
+      "title": "Definitions",
+      "level": 2,
+      "parent_num": "3",
+      "full_path": "3.3.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "3.2",
+      "title": "Abbreviations",
+      "level": 2,
+      "parent_num": "3",
+      "full_path": "3.3.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4",
+      "title": "General",
+      "level": 1,
+      "parent_num": null,
+      "full_path": "4"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.1",
+      "title": "Introduction",
+      "level": 2,
+      "parent_num": "4",
+      "full_path": "4.4.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.2",
+      "title": "RLC architecture",
+      "level": 2,
+      "parent_num": "4",
+      "full_path": "4.4.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.2.1",
+      "title": "RLC entities",
+      "level": 3,
+      "parent_num": "4.2",
+      "full_path": "4.4.2.4.2.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.2.1.1",
+      "title": "TM RLC entity",
+      "level": 4,
+      "parent_num": "4.2.1",
+      "full_path": "4.4.2.4.2.1.4.2.1.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.2.1.1.1",
+      "title": "General",
+      "level": 5,
+      "parent_num": "4.2.1.1",
+      "full_path": "4.4.2.4.2.1.4.2.1.1.4.2.1.1.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.2.1.1.2",
+      "title": "Transmitting TM RLC entity",
+      "level": 5,
+      "parent_num": "4.2.1.1",
+      "full_path": "4.4.2.4.2.1.4.2.1.1.4.2.1.1.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.2.1.1.3",
+      "title": "Receiving TM RLC entity",
+      "level": 5,
+      "parent_num": "4.2.1.1",
+      "full_path": "4.4.2.4.2.1.4.2.1.1.4.2.1.1.3"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.2.1.2",
+      "title": "UM RLC entity",
+      "level": 4,
+      "parent_num": "4.2.1",
+      "full_path": "4.4.2.4.2.1.4.2.1.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.2.1.2.1",
+      "title": "General",
+      "level": 5,
+      "parent_num": "4.2.1.2",
+      "full_path": "4.4.2.4.2.1.4.2.1.2.4.2.1.2.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.2.1.2.2",
+      "title": "Transmitting UM RLC entity",
+      "level": 5,
+      "parent_num": "4.2.1.2",
+      "full_path": "4.4.2.4.2.1.4.2.1.2.4.2.1.2.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.2.1.2.3",
+      "title": "Receiving UM RLC entity",
+      "level": 5,
+      "parent_num": "4.2.1.2",
+      "full_path": "4.4.2.4.2.1.4.2.1.2.4.2.1.2.3"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.2.1.3",
+      "title": "AM RLC entity",
+      "level": 4,
+      "parent_num": "4.2.1",
+      "full_path": "4.4.2.4.2.1.4.2.1.3"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.2.1.3.1",
+      "title": "General",
+      "level": 5,
+      "parent_num": "4.2.1.3",
+      "full_path": "4.4.2.4.2.1.4.2.1.3.4.2.1.3.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.2.1.3.2",
+      "title": "Transmitting side",
+      "level": 5,
+      "parent_num": "4.2.1.3",
+      "full_path": "4.4.2.4.2.1.4.2.1.3.4.2.1.3.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.2.1.3.3",
+      "title": "Receiving side",
+      "level": 5,
+      "parent_num": "4.2.1.3",
+      "full_path": "4.4.2.4.2.1.4.2.1.3.4.2.1.3.3"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.3",
+      "title": "Services",
+      "level": 2,
+      "parent_num": "4",
+      "full_path": "4.4.3"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.3.1",
+      "title": "Services provided to upper layers",
+      "level": 3,
+      "parent_num": "4.3",
+      "full_path": "4.4.3.4.3.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.3.2",
+      "title": "Services expected from lower layers",
+      "level": 3,
+      "parent_num": "4.3",
+      "full_path": "4.4.3.4.3.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "4.4",
+      "title": "Functions",
+      "level": 2,
+      "parent_num": "4",
+      "full_path": "4.4.4"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5",
+      "title": "Procedures",
+      "level": 1,
+      "parent_num": null,
+      "full_path": "5"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.1",
+      "title": "RLC entity handling",
+      "level": 2,
+      "parent_num": "5",
+      "full_path": "5.5.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.1.1",
+      "title": "RLC entity establishment",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.1.2",
+      "title": "RLC entity re-establishment",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.1.3",
+      "title": "RLC entity release",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.3"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2",
+      "title": "Data transfer procedures",
+      "level": 2,
+      "parent_num": "5",
+      "full_path": "5.5.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.1",
+      "title": "TM data transfer",
+      "level": 3,
+      "parent_num": "5.2",
+      "full_path": "5.5.2.5.2.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.1.1",
+      "title": "Transmit operations",
+      "level": 4,
+      "parent_num": "5.2.1",
+      "full_path": "5.5.2.5.2.1.5.2.1.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.1.1.1",
+      "title": "General",
+      "level": 5,
+      "parent_num": "5.2.1.1",
+      "full_path": "5.5.2.5.2.1.5.2.1.1.5.2.1.1.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.1.2",
+      "title": "Receive operations",
+      "level": 4,
+      "parent_num": "5.2.1",
+      "full_path": "5.5.2.5.2.1.5.2.1.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.1.2.1",
+      "title": "General",
+      "level": 5,
+      "parent_num": "5.2.1.2",
+      "full_path": "5.5.2.5.2.1.5.2.1.2.5.2.1.2.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.2",
+      "title": "UM data transfer",
+      "level": 3,
+      "parent_num": "5.2",
+      "full_path": "5.5.2.5.2.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.2.1",
+      "title": "Transmit operations",
+      "level": 4,
+      "parent_num": "5.2.2",
+      "full_path": "5.5.2.5.2.2.5.2.2.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.2.1.1",
+      "title": "General",
+      "level": 5,
+      "parent_num": "5.2.2.1",
+      "full_path": "5.5.2.5.2.2.5.2.2.1.5.2.2.1.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.2.2",
+      "title": "Receive operations",
+      "level": 4,
+      "parent_num": "5.2.2",
+      "full_path": "5.5.2.5.2.2.5.2.2.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.2.2.1",
+      "title": "General",
+      "level": 5,
+      "parent_num": "5.2.2.2",
+      "full_path": "5.5.2.5.2.2.5.2.2.2.5.2.2.2.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.2.2.2",
+      "title": "Actions when an UMD PDU is received from lower layer",
+      "level": 5,
+      "parent_num": "5.2.2.2",
+      "full_path": "5.5.2.5.2.2.5.2.2.2.5.2.2.2.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.2.2.3",
+      "title": "Actions when an UMD PDU is placed in the reception buffer",
+      "level": 5,
+      "parent_num": "5.2.2.2",
+      "full_path": "5.5.2.5.2.2.5.2.2.2.5.2.2.2.3"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.2.2.4",
+      "title": "Actions when t-Reassembly expires",
+      "level": 5,
+      "parent_num": "5.2.2.2",
+      "full_path": "5.5.2.5.2.2.5.2.2.2.5.2.2.2.4"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.3",
+      "title": "AM data transfer",
+      "level": 3,
+      "parent_num": "5.2",
+      "full_path": "5.5.2.5.2.3"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.3.1",
+      "title": "Transmit operations",
+      "level": 4,
+      "parent_num": "5.2.3",
+      "full_path": "5.5.2.5.2.3.5.2.3.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.3.1.1",
+      "title": "General",
+      "level": 5,
+      "parent_num": "5.2.3.1",
+      "full_path": "5.5.2.5.2.3.5.2.3.1.5.2.3.1.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.3.2",
+      "title": "Receive operations",
+      "level": 4,
+      "parent_num": "5.2.3",
+      "full_path": "5.5.2.5.2.3.5.2.3.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.3.2.1",
+      "title": "General",
+      "level": 5,
+      "parent_num": "5.2.3.2",
+      "full_path": "5.5.2.5.2.3.5.2.3.2.5.2.3.2.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.3.2.2",
+      "title": "Actions when an AMD PDU is received from lower layer",
+      "level": 5,
+      "parent_num": "5.2.3.2",
+      "full_path": "5.5.2.5.2.3.5.2.3.2.5.2.3.2.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.3.2.3",
+      "title": "Actions when an AMD PDU is placed in the reception buffer",
+      "level": 5,
+      "parent_num": "5.2.3.2",
+      "full_path": "5.5.2.5.2.3.5.2.3.2.5.2.3.2.3"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.3.2.4",
+      "title": "Actions when *t-Reassembly* expires",
+      "level": 5,
+      "parent_num": "5.2.3.2",
+      "full_path": "5.5.2.5.2.3.5.2.3.2.5.2.3.2.4"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.2.3.2.5",
+      "title": "Actions when *t-RxDiscard* expires",
+      "level": 5,
+      "parent_num": "5.2.3.2",
+      "full_path": "5.5.2.5.2.3.5.2.3.2.5.2.3.2.5"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.3",
+      "title": "ARQ procedures",
+      "level": 2,
+      "parent_num": "5",
+      "full_path": "5.5.3"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.3.1",
+      "title": "General",
+      "level": 3,
+      "parent_num": "5.3",
+      "full_path": "5.5.3.5.3.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.3.2",
+      "title": "Retransmission",
+      "level": 3,
+      "parent_num": "5.3",
+      "full_path": "5.5.3.5.3.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.3.3",
+      "title": "Polling",
+      "level": 3,
+      "parent_num": "5.3",
+      "full_path": "5.5.3.5.3.3"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.3.3.1",
+      "title": "General",
+      "level": 4,
+      "parent_num": "5.3.3",
+      "full_path": "5.5.3.5.3.3.5.3.3.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.3.3.2",
+      "title": "Transmission of a AMD PDU",
+      "level": 4,
+      "parent_num": "5.3.3",
+      "full_path": "5.5.3.5.3.3.5.3.3.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.3.3.3",
+      "title": "Reception of a STATUS report",
+      "level": 4,
+      "parent_num": "5.3.3",
+      "full_path": "5.5.3.5.3.3.5.3.3.3"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.3.3.4",
+      "title": "Expiry of *t-PollRetransmit*",
+      "level": 4,
+      "parent_num": "5.3.3",
+      "full_path": "5.5.3.5.3.3.5.3.3.4"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.3.4",
+      "title": "Status reporting",
+      "level": 3,
+      "parent_num": "5.3",
+      "full_path": "5.5.3.5.3.4"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.4",
+      "title": "SDU discard procedures",
+      "level": 2,
+      "parent_num": "5",
+      "full_path": "5.5.4"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.5",
+      "title": "Data volume calculation",
+      "level": 2,
+      "parent_num": "5",
+      "full_path": "5.5.5"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.6",
+      "title": "Handling of unknown, unforeseen and erroneous protocol data",
+      "level": 2,
+      "parent_num": "5",
+      "full_path": "5.5.6"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "5.6.1",
+      "title": "Reception of PDU with reserved or invalid values",
+      "level": 3,
+      "parent_num": "5.6",
+      "full_path": "5.5.6.5.6.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6",
+      "title": "Protocol data units, formats and parameters",
+      "level": 1,
+      "parent_num": null,
+      "full_path": "6"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.1",
+      "title": "Protocol data units",
+      "level": 2,
+      "parent_num": "6",
+      "full_path": "6.6.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.1.1",
+      "title": "General",
+      "level": 3,
+      "parent_num": "6.1",
+      "full_path": "6.6.1.6.1.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.1.2",
+      "title": "RLC data PDU",
+      "level": 3,
+      "parent_num": "6.1",
+      "full_path": "6.6.1.6.1.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.1.3",
+      "title": "RLC control PDU",
+      "level": 3,
+      "parent_num": "6.1",
+      "full_path": "6.6.1.6.1.3"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2",
+      "title": "Formats and parameters",
+      "level": 2,
+      "parent_num": "6",
+      "full_path": "6.6.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.1",
+      "title": "General",
+      "level": 3,
+      "parent_num": "6.2",
+      "full_path": "6.6.2.6.2.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.2",
+      "title": "Formats",
+      "level": 3,
+      "parent_num": "6.2",
+      "full_path": "6.6.2.6.2.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.2.1",
+      "title": "General",
+      "level": 4,
+      "parent_num": "6.2.2",
+      "full_path": "6.6.2.6.2.2.6.2.2.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.2.2",
+      "title": "TMD PDU",
+      "level": 4,
+      "parent_num": "6.2.2",
+      "full_path": "6.6.2.6.2.2.6.2.2.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.2.3",
+      "title": "UMD PDU",
+      "level": 4,
+      "parent_num": "6.2.2",
+      "full_path": "6.6.2.6.2.2.6.2.2.3"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.2.4",
+      "title": "AMD PDU",
+      "level": 4,
+      "parent_num": "6.2.2",
+      "full_path": "6.6.2.6.2.2.6.2.2.4"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.2.5",
+      "title": "STATUS PDU",
+      "level": 4,
+      "parent_num": "6.2.2",
+      "full_path": "6.6.2.6.2.2.6.2.2.5"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.3",
+      "title": "Parameters",
+      "level": 3,
+      "parent_num": "6.2",
+      "full_path": "6.6.2.6.2.3"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.3.1",
+      "title": "General",
+      "level": 4,
+      "parent_num": "6.2.3",
+      "full_path": "6.6.2.6.2.3.6.2.3.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.3.2",
+      "title": "Data field",
+      "level": 4,
+      "parent_num": "6.2.3",
+      "full_path": "6.6.2.6.2.3.6.2.3.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.3.3",
+      "title": "Sequence Number (SN) field",
+      "level": 4,
+      "parent_num": "6.2.3",
+      "full_path": "6.6.2.6.2.3.6.2.3.3"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.3.4",
+      "title": "Segmentation Info (SI) field",
+      "level": 4,
+      "parent_num": "6.2.3",
+      "full_path": "6.6.2.6.2.3.6.2.3.4"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.3.5",
+      "title": "Segment Offset (SO) field",
+      "level": 4,
+      "parent_num": "6.2.3",
+      "full_path": "6.6.2.6.2.3.6.2.3.5"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.3.6",
+      "title": "Data/Control (D/C) field",
+      "level": 4,
+      "parent_num": "6.2.3",
+      "full_path": "6.6.2.6.2.3.6.2.3.6"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.3.7",
+      "title": "Polling bit (P) field",
+      "level": 4,
+      "parent_num": "6.2.3",
+      "full_path": "6.6.2.6.2.3.6.2.3.7"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.3.8",
+      "title": "Reserved (R) field",
+      "level": 4,
+      "parent_num": "6.2.3",
+      "full_path": "6.6.2.6.2.3.6.2.3.8"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.3.9",
+      "title": "Control PDU Type (CPT) field",
+      "level": 4,
+      "parent_num": "6.2.3",
+      "full_path": "6.6.2.6.2.3.6.2.3.9"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.3.10",
+      "title": "Acknowledgement SN (ACK_SN) field",
+      "level": 4,
+      "parent_num": "6.2.3",
+      "full_path": "6.6.2.6.2.3.6.2.3.10"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.3.11",
+      "title": "Extension bit 1 (E1) field",
+      "level": 4,
+      "parent_num": "6.2.3",
+      "full_path": "6.6.2.6.2.3.6.2.3.11"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.3.12",
+      "title": "Negative Acknowledgement SN (NACK_SN) field",
+      "level": 4,
+      "parent_num": "6.2.3",
+      "full_path": "6.6.2.6.2.3.6.2.3.12"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.3.13",
+      "title": "Extension bit 2 (E2) field",
+      "level": 4,
+      "parent_num": "6.2.3",
+      "full_path": "6.6.2.6.2.3.6.2.3.13"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.3.14",
+      "title": "SO start (SOstart) field",
+      "level": 4,
+      "parent_num": "6.2.3",
+      "full_path": "6.6.2.6.2.3.6.2.3.14"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.3.15",
+      "title": "SO end (SOend) field",
+      "level": 4,
+      "parent_num": "6.2.3",
+      "full_path": "6.6.2.6.2.3.6.2.3.15"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.3.16",
+      "title": "Extension bit 3 (E3) field",
+      "level": 4,
+      "parent_num": "6.2.3",
+      "full_path": "6.6.2.6.2.3.6.2.3.16"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "6.2.3.17",
+      "title": "NACK range field",
+      "level": 4,
+      "parent_num": "6.2.3",
+      "full_path": "6.6.2.6.2.3.6.2.3.17"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "7",
+      "title": "Variables, constants and timers",
+      "level": 1,
+      "parent_num": null,
+      "full_path": "7"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "7.1",
+      "title": "State variables",
+      "level": 2,
+      "parent_num": "7",
+      "full_path": "7.7.1"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "7.2",
+      "title": "Constants",
+      "level": 2,
+      "parent_num": "7",
+      "full_path": "7.7.2"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "7.3",
+      "title": "Timers",
+      "level": 2,
+      "parent_num": "7",
+      "full_path": "7.7.3"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "7.4",
+      "title": "Configurable parameters",
+      "level": 2,
+      "parent_num": "7",
+      "full_path": "7.7.4"
+    },
+    {
+      "spec_id": "38.322",
+      "num": "",
+      "title": "Annex A (informative):\\",
+      "level": 8,
+      "parent_num": "7.4",
+      "full_path": "7.7.4"
+    }
+  ],
+  "requirements": [],
+  "procedures": [
+    {
+      "id": "PROC-38.322-5",
+      "spec_id": "38.322",
+      "section_num": "5",
+      "name": "Procedures",
+      "trigger": null,
+      "outcome": null,
+      "steps": []
+    }
+  ],
+  "concepts": [
+    {
+      "name": "nr-sidelink-communication",
+      "spec_id": "38.322",
+      "definition": "AS functionality enabling at least V2X Communication as defined in TS 23.287 \\[6\\] and ProSe communication (including ProSe non-Relay, UE-to-Network Relay and UE-to-UE Relay communication (including ProSe UE-to-UE Relay communication with integrated discovery)) as defined in TS 23.304 \\[8\\], between two or more nearby UEs, using NR technology but not traversing any network node.",
+      "source": "definitions"
+    },
+    {
+      "name": "nr-sidelink-discovery",
+      "spec_id": "38.322",
+      "definition": "AS functionality enabling ProSe non-Relay Discovery, ProSe UE-to-Network Relay discovery and ProSe UE-to-UE Relay discovery for Proximity based Services as defined in TS 23.304 \\[8\\] between two or more nearby UEs, using NR technology but not traversing any network node.",
+      "source": "definitions"
+    }
+  ],
+  "cross_references": [
+    {
+      "from_spec_id": "38.322",
+      "from_section": "",
+      "to_spec_id": "21.905",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "",
+      "to_spec_id": "38.300",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "",
+      "to_spec_id": "38.321",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "",
+      "to_spec_id": "38.323",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "",
+      "to_spec_id": "38.331",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "",
+      "to_spec_id": "23.287",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "",
+      "to_spec_id": "38.340",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "",
+      "to_spec_id": "23.304",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "",
+      "to_spec_id": "38.351",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "3.1",
+      "to_spec_id": "21.905",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "3.1",
+      "to_spec_id": "21.905",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "3.1",
+      "to_spec_id": "38.323",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "3.1",
+      "to_spec_id": "23.287",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "3.1",
+      "to_spec_id": "23.304",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "3.1",
+      "to_spec_id": "23.304",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "3.2",
+      "to_spec_id": "21.905",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "3.2",
+      "to_spec_id": "21.905",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "4.2",
+      "to_spec_id": "38.340",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "4.2",
+      "to_spec_id": "38.351",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.1",
+      "to_spec_id": "38.322",
+      "to_section": "5.2.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.1",
+      "to_spec_id": "38.322",
+      "to_section": "5.2.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.2",
+      "to_spec_id": "38.322",
+      "to_section": "5.2.2.2.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.2",
+      "to_spec_id": "38.322",
+      "to_section": "5.2.2.2.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.2",
+      "to_spec_id": "38.322",
+      "to_section": "5.2.2.2.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.2",
+      "to_spec_id": "38.323",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.2",
+      "to_spec_id": "38.322",
+      "to_section": "5.2.3.2.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.2",
+      "to_spec_id": "38.322",
+      "to_section": "5.2.3.2.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.2",
+      "to_spec_id": "38.322",
+      "to_section": "5.2.3.2.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.2",
+      "to_spec_id": "38.322",
+      "to_section": "5.2.3.2.5",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.3",
+      "to_spec_id": "38.322",
+      "to_section": "6.2.2.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.3",
+      "to_spec_id": "38.322",
+      "to_section": "5.3.3.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.3",
+      "to_spec_id": "38.322",
+      "to_section": "5.2.3.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.3",
+      "to_spec_id": "38.322",
+      "to_section": "5.2.3.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.3",
+      "to_spec_id": "38.322",
+      "to_section": "5.2.3.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.3",
+      "to_spec_id": "38.322",
+      "to_section": "5.2.3.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.3",
+      "to_spec_id": "38.322",
+      "to_section": "5.2.3.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.3",
+      "to_spec_id": "38.322",
+      "to_section": "5.3.3.2.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "5.3",
+      "to_spec_id": "38.322",
+      "to_section": "5.2.3.2.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "6.1",
+      "to_spec_id": "38.322",
+      "to_section": "6.1.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "6.1",
+      "to_spec_id": "38.322",
+      "to_section": "6.1.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "6.2",
+      "to_spec_id": "38.322",
+      "to_section": "6.2.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "6.2",
+      "to_spec_id": "38.322",
+      "to_section": "6.2.3.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "6.2",
+      "to_spec_id": "38.322",
+      "to_section": "6.2.2.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "6.2",
+      "to_spec_id": "38.340",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "6.2",
+      "to_spec_id": "38.351",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "7.1",
+      "to_spec_id": "38.322",
+      "to_section": "5.3.3.2.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "7.1",
+      "to_spec_id": "38.322",
+      "to_section": "5.3.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "7.3",
+      "to_spec_id": "38.331",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "7.3",
+      "to_spec_id": "38.322",
+      "to_section": "5.3.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "7.3",
+      "to_spec_id": "38.322",
+      "to_section": "5.3.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "7.3",
+      "to_spec_id": "38.322",
+      "to_section": "5.2.3.2.5",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "7.4",
+      "to_spec_id": "38.331",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "7.4",
+      "to_spec_id": "38.322",
+      "to_section": "5.3.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "7.4",
+      "to_spec_id": "38.322",
+      "to_section": "5.3.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "7.4",
+      "to_spec_id": "38.322",
+      "to_section": "5.3.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "38.322",
+      "from_section": "7.4",
+      "to_spec_id": "38.322",
+      "to_section": "5.2.3",
+      "ref_type": "internal_section"
+    }
+  ]
+}

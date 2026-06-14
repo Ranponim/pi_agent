@@ -1,0 +1,22 @@
+# LLM Wiki Index
+
+## Specs
+- [[38.323]] — 3GPP TS 38.323 — NR PDCP (synthetic fixture) (synthetic)
+- [[38.322]] — 3GPP TS 38.322 — NR RLC (synthetic fixture) (synthetic)
+- [[38.321]] — 3GPP TS 38.321 — NR MAC (synthetic fixture) (synthetic)
+- [[38.214]] — 3GPP TS 38.214 — NR Physical layer measurements (synthetic fixture) (synthetic)
+- [[38.213]] — 3GPP TS 38.213 — NR Physical layer procedures (synthetic fixture) (synthetic)
+- [[38.212]] — 3GPP TS 38.212 — NR Multiplexing and channel coding (synthetic fixture) (synthetic)
+- [[38.211]] — 3GPP TS 38.211 — NR Physical channels and modulation (synthetic fixture) (synthetic)
+- [[36.323]] — 3GPP TS 36.323 — E-UTRA PDCP (synthetic fixture) (synthetic)
+- [[36.322]] — 3GPP TS 36.322 — E-UTRA RLC (synthetic fixture) (synthetic)
+- [[36.321]] — 3GPP TS 36.321 — E-UTRA MAC (synthetic fixture) (synthetic)
+- [[36.214]] — 3GPP TS 36.214 — E-UTRA Physical layer measurements (synthetic fixture) (synthetic)
+- [[36.213]] — 3GPP TS 36.213 — E-UTRA Physical layer procedures (synthetic fixture) (synthetic)
+- [[36.212]] — 3GPP TS 36.212 — E-UTRA Multiplexing and channel coding (synthetic fixture) (synthetic)
+- [[36.211]] — 3GPP TS 36.211 — E-UTRA Physical channels and modulation (synthetic fixture) (synthetic)
+- [[38.331]] — 3GPP TS 38.331 — NR RRC (synthetic fixture) (synthetic)
+- [[38.300]] — 3GPP TS 38.300 — NR Overall Architecture (synthetic fixture) (synthetic)
+- [[37.324]] — 3GPP TS 37.324 — SDAP (Service Data Adaptation Protocol) (synthetic fixture) (synthetic)
+- [[36.331]] — 3GPP TS 36.331 — E-UTRA RRC (synthetic fixture) (synthetic)
+- [[36.300]] — 3GPP TS 36.300 — E-UTRA Overall Architecture (synthetic fixture) (synthetic)

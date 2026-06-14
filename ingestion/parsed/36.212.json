@@ -1,0 +1,4451 @@
+{
+  "spec_id": "36.212",
+  "version": "g30",
+  "title": "References",
+  "sections": [
+    {
+      "spec_id": "36.212",
+      "num": "2",
+      "title": "References",
+      "level": 1,
+      "parent_num": null,
+      "full_path": "2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "3",
+      "title": "Definitions, symbols and abbreviations",
+      "level": 1,
+      "parent_num": null,
+      "full_path": "3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "3.1",
+      "title": "Definitions",
+      "level": 2,
+      "parent_num": "3",
+      "full_path": "3.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "3.2",
+      "title": "Symbols",
+      "level": 2,
+      "parent_num": "3",
+      "full_path": "3.3.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "3.3",
+      "title": "Abbreviations",
+      "level": 2,
+      "parent_num": "3",
+      "full_path": "3.3.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "4",
+      "title": "Mapping to physical channels",
+      "level": 1,
+      "parent_num": null,
+      "full_path": "4"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "4.1",
+      "title": "Uplink",
+      "level": 2,
+      "parent_num": "4",
+      "full_path": "4.4.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "4.2",
+      "title": "Downlink",
+      "level": 2,
+      "parent_num": "4",
+      "full_path": "4.4.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "4.3",
+      "title": "Sidelink",
+      "level": 2,
+      "parent_num": "4",
+      "full_path": "4.4.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5",
+      "title": "Channel coding, multiplexing and interleaving",
+      "level": 1,
+      "parent_num": null,
+      "full_path": "5"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.1",
+      "title": "Generic procedures",
+      "level": 2,
+      "parent_num": "5",
+      "full_path": "5.5.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.1.1",
+      "title": "CRC calculation",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.1.2",
+      "title": "Code block segmentation and code block CRC attachment",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.1.3",
+      "title": "Channel coding",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.1.3.1",
+      "title": "Tail biting convolutional coding",
+      "level": 4,
+      "parent_num": "5.1.3",
+      "full_path": "5.5.1.5.1.3.5.1.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.1.3.2",
+      "title": "Turbo coding",
+      "level": 4,
+      "parent_num": "5.1.3",
+      "full_path": "5.5.1.5.1.3.5.1.3.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.1.3.2.1",
+      "title": "Turbo encoder",
+      "level": 5,
+      "parent_num": "5.1.3.2",
+      "full_path": "5.5.1.5.1.3.5.1.3.2.5.1.3.2.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.1.3.2.2",
+      "title": "Trellis termination for turbo encoder",
+      "level": 5,
+      "parent_num": "5.1.3.2",
+      "full_path": "5.5.1.5.1.3.5.1.3.2.5.1.3.2.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.1.3.2.3",
+      "title": "Turbo code internal interleaver",
+      "level": 5,
+      "parent_num": "5.1.3.2",
+      "full_path": "5.5.1.5.1.3.5.1.3.2.5.1.3.2.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.1.4",
+      "title": "Rate matching",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.4"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.1.4.1",
+      "title": "Rate matching for turbo coded transport channels",
+      "level": 4,
+      "parent_num": "5.1.4",
+      "full_path": "5.5.1.5.1.4.5.1.4.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.1.4.1.1",
+      "title": "Sub-block interleaver",
+      "level": 5,
+      "parent_num": "5.1.4.1",
+      "full_path": "5.5.1.5.1.4.5.1.4.1.5.1.4.1.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.1.4.1.2",
+      "title": "Bit collection, selection and transmission",
+      "level": 5,
+      "parent_num": "5.1.4.1",
+      "full_path": "5.5.1.5.1.4.5.1.4.1.5.1.4.1.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.1.4.2",
+      "title": "Rate matching for convolutionally coded transport channels and control information",
+      "level": 4,
+      "parent_num": "5.1.4",
+      "full_path": "5.5.1.5.1.4.5.1.4.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.1.4.2.1",
+      "title": "Sub-block interleaver",
+      "level": 5,
+      "parent_num": "5.1.4.2",
+      "full_path": "5.5.1.5.1.4.5.1.4.2.5.1.4.2.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.1.4.2.2",
+      "title": "Bit collection, selection and transmission",
+      "level": 5,
+      "parent_num": "5.1.4.2",
+      "full_path": "5.5.1.5.1.4.5.1.4.2.5.1.4.2.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.1.5",
+      "title": "Code block concatenation",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.5"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2",
+      "title": "Uplink transport channels and control information",
+      "level": 2,
+      "parent_num": "5",
+      "full_path": "5.5.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.1",
+      "title": "Random access channel",
+      "level": 3,
+      "parent_num": "5.2",
+      "full_path": "5.5.2.5.2.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.2",
+      "title": "Uplink shared channel",
+      "level": 3,
+      "parent_num": "5.2",
+      "full_path": "5.5.2.5.2.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.2.1",
+      "title": "Transport block CRC attachment",
+      "level": 4,
+      "parent_num": "5.2.2",
+      "full_path": "5.5.2.5.2.2.5.2.2.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.2.2",
+      "title": "Code block segmentation and code block CRC attachment",
+      "level": 4,
+      "parent_num": "5.2.2",
+      "full_path": "5.5.2.5.2.2.5.2.2.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.2.3",
+      "title": "Channel coding of UL-SCH",
+      "level": 4,
+      "parent_num": "5.2.2",
+      "full_path": "5.5.2.5.2.2.5.2.2.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.2.4",
+      "title": "Rate matching",
+      "level": 4,
+      "parent_num": "5.2.2",
+      "full_path": "5.5.2.5.2.2.5.2.2.4"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.2.5",
+      "title": "Code block concatenation",
+      "level": 4,
+      "parent_num": "5.2.2",
+      "full_path": "5.5.2.5.2.2.5.2.2.5"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.2.6",
+      "title": "Channel coding of control information",
+      "level": 4,
+      "parent_num": "5.2.2",
+      "full_path": "5.5.2.5.2.2.5.2.2.6"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.2.6.1",
+      "title": "Channel quality information formats for wideband CQI reports",
+      "level": 5,
+      "parent_num": "5.2.2.6",
+      "full_path": "5.5.2.5.2.2.5.2.2.6.5.2.2.6.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.2.6.2",
+      "title": "Channel quality information formats for higher layer configured subband CQI reports",
+      "level": 5,
+      "parent_num": "5.2.2.6",
+      "full_path": "5.5.2.5.2.2.5.2.2.6.5.2.2.6.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.2.6.3",
+      "title": "Channel quality information formats for UE selected subband CQI reports",
+      "level": 5,
+      "parent_num": "5.2.2.6",
+      "full_path": "5.5.2.5.2.2.5.2.2.6.5.2.2.6.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.2.6.4",
+      "title": "Channel coding for CQI/PMI information in PUSCH",
+      "level": 5,
+      "parent_num": "5.2.2.6",
+      "full_path": "5.5.2.5.2.2.5.2.2.6.5.2.2.6.4"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.2.6.5",
+      "title": "Channel coding for more than 11 bits of HARQ-ACK information",
+      "level": 5,
+      "parent_num": "5.2.2.6",
+      "full_path": "5.5.2.5.2.2.5.2.2.6.5.2.2.6.5"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "",
+      "title": "5.2.2.6A Channel coding of AUL-UCI",
+      "level": 4,
+      "parent_num": "5.2.2",
+      "full_path": "5.5.2.5.2.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.2.7",
+      "title": "Data and control multiplexing",
+      "level": 4,
+      "parent_num": "5.2.2",
+      "full_path": "5.5.2.5.2.2.5.2.2.7"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "",
+      "title": "5.2.2.7A Data and control multiplexing for Partial PUSCH Mode 1",
+      "level": 4,
+      "parent_num": "5.2.2",
+      "full_path": "5.5.2.5.2.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "",
+      "title": "5.2.2.7B Data and control multiplexing for AUL PUSCH",
+      "level": 4,
+      "parent_num": "5.2.2",
+      "full_path": "5.5.2.5.2.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.2.8",
+      "title": "Channel interleaver",
+      "level": 4,
+      "parent_num": "5.2.2",
+      "full_path": "5.5.2.5.2.2.5.2.2.8"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.3",
+      "title": "Uplink control information on PUCCH",
+      "level": 3,
+      "parent_num": "5.2",
+      "full_path": "5.5.2.5.2.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.3.1",
+      "title": "Channel coding for UCI HARQ-ACK on PUCCH",
+      "level": 4,
+      "parent_num": "5.2.3",
+      "full_path": "5.5.2.5.2.3.5.2.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "",
+      "title": "5.2.3.1A Channel coding for UCI HARQ-ACK on SPUCCH",
+      "level": 4,
+      "parent_num": "5.2.3",
+      "full_path": "5.5.2.5.2.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.3.2",
+      "title": "Channel coding for UCI scheduling request",
+      "level": 4,
+      "parent_num": "5.2.3",
+      "full_path": "5.5.2.5.2.3.5.2.3.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.3.3",
+      "title": "Channel coding for UCI channel quality information",
+      "level": 4,
+      "parent_num": "5.2.3",
+      "full_path": "5.5.2.5.2.3.5.2.3.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.3.3.1",
+      "title": "Channel quality information formats for wideband reports",
+      "level": 5,
+      "parent_num": "5.2.3.3",
+      "full_path": "5.5.2.5.2.3.5.2.3.3.5.2.3.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.3.3.2",
+      "title": "Channel quality information formats for UE-selected sub-band reports",
+      "level": 5,
+      "parent_num": "5.2.3.3",
+      "full_path": "5.5.2.5.2.3.5.2.3.3.5.2.3.3.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.3.4",
+      "title": "Channel coding for UCI channel quality information and HARQ-ACK",
+      "level": 4,
+      "parent_num": "5.2.3",
+      "full_path": "5.5.2.5.2.3.5.2.3.4"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.4",
+      "title": "Uplink control information on PUSCH without UL-SCH data",
+      "level": 3,
+      "parent_num": "5.2",
+      "full_path": "5.5.2.5.2.4"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.4.1",
+      "title": "Channel coding of control information",
+      "level": 4,
+      "parent_num": "5.2.4",
+      "full_path": "5.5.2.5.2.4.5.2.4.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.4.2",
+      "title": "Control information mapping",
+      "level": 4,
+      "parent_num": "5.2.4",
+      "full_path": "5.5.2.5.2.4.5.2.4.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.2.4.3",
+      "title": "Channel interleaver",
+      "level": 4,
+      "parent_num": "5.2.4",
+      "full_path": "5.5.2.5.2.4.5.2.4.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3",
+      "title": "Downlink transport channels and control information",
+      "level": 2,
+      "parent_num": "5",
+      "full_path": "5.5.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.1",
+      "title": "Broadcast channel",
+      "level": 3,
+      "parent_num": "5.3",
+      "full_path": "5.5.3.5.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.1.1",
+      "title": "Transport block CRC attachment",
+      "level": 4,
+      "parent_num": "5.3.1",
+      "full_path": "5.5.3.5.3.1.5.3.1.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.1.2",
+      "title": "Channel coding",
+      "level": 4,
+      "parent_num": "5.3.1",
+      "full_path": "5.5.3.5.3.1.5.3.1.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.1.3",
+      "title": "Rate matching",
+      "level": 4,
+      "parent_num": "5.3.1",
+      "full_path": "5.5.3.5.3.1.5.3.1.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.2",
+      "title": "Downlink shared channel, Paging channel and Multicast channel",
+      "level": 3,
+      "parent_num": "5.3",
+      "full_path": "5.5.3.5.3.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.2.1",
+      "title": "Transport block CRC attachment",
+      "level": 4,
+      "parent_num": "5.3.2",
+      "full_path": "5.5.3.5.3.2.5.3.2.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.2.2",
+      "title": "Code block segmentation and code block CRC attachment",
+      "level": 4,
+      "parent_num": "5.3.2",
+      "full_path": "5.5.3.5.3.2.5.3.2.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.2.3",
+      "title": "Channel coding",
+      "level": 4,
+      "parent_num": "5.3.2",
+      "full_path": "5.5.3.5.3.2.5.3.2.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.2.4",
+      "title": "Rate matching",
+      "level": 4,
+      "parent_num": "5.3.2",
+      "full_path": "5.5.3.5.3.2.5.3.2.4"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.2.5",
+      "title": "Code block concatenation",
+      "level": 4,
+      "parent_num": "5.3.2",
+      "full_path": "5.5.3.5.3.2.5.3.2.5"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3",
+      "title": "Downlink control information",
+      "level": 3,
+      "parent_num": "5.3",
+      "full_path": "5.5.3.5.3.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1",
+      "title": "DCI formats",
+      "level": 4,
+      "parent_num": "5.3.3",
+      "full_path": "5.5.3.5.3.3.5.3.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.1",
+      "title": "Format 0",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "",
+      "title": "5.3.3.1.1A Format 0A",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "",
+      "title": "5.3.3.1.1B Format 0B",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "",
+      "title": "5.3.3.1.1C Format 0C",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.2",
+      "title": "Format 1",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.3",
+      "title": "Format 1A",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "",
+      "title": "5.3.3.1.3A Format 1B",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.4",
+      "title": "Format 1C",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.4"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "",
+      "title": "5.3.3.1.4A Format 1D",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.5",
+      "title": "Format 2",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.5"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "",
+      "title": "5.3.3.1.5A Format 2A",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "",
+      "title": "5.3.3.1.5B Format 2B",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "",
+      "title": "5.3.3.1.5C Format 2C",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "",
+      "title": "5.3.3.1.5D Format 2D",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.6",
+      "title": "Format 3",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.6"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.7",
+      "title": "Format 3A",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.7"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "",
+      "title": "5.3.3.1.7A Format 3B",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.8",
+      "title": "Format 4",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.8"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "",
+      "title": "5.3.3.1.8A Format 4A",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "",
+      "title": "5.3.3.1.8B Format 4B",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.9",
+      "title": "Format 5",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.9"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "",
+      "title": "5.3.3.1.9A Format 5A",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.10",
+      "title": "Format 6-0A",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.10"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.11",
+      "title": "Format 6-0B",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.11"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.12",
+      "title": "Format 6-1A",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.12"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.13",
+      "title": "Format 6-1B",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.13"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.14",
+      "title": "Format 6-2",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.14"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.15",
+      "title": "Format 7-0A",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.15"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.16",
+      "title": "Format 7-0B",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.16"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.17",
+      "title": "Format 7-1A",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.17"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.18",
+      "title": "Format 7-1B",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.18"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.19",
+      "title": "Format 7-1C",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.19"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.20",
+      "title": "Format 7-1D",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.20"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.21",
+      "title": "Format 7-1E",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.21"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.22",
+      "title": "Format 7-1F",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.22"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.1.23",
+      "title": "Format 7-1G",
+      "level": 5,
+      "parent_num": "5.3.3.1",
+      "full_path": "5.5.3.5.3.3.5.3.3.1.5.3.3.1.23"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.2",
+      "title": "CRC attachment",
+      "level": 4,
+      "parent_num": "5.3.3",
+      "full_path": "5.5.3.5.3.3.5.3.3.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.3",
+      "title": "Channel coding",
+      "level": 4,
+      "parent_num": "5.3.3",
+      "full_path": "5.5.3.5.3.3.5.3.3.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.3.4",
+      "title": "Rate matching",
+      "level": 4,
+      "parent_num": "5.3.3",
+      "full_path": "5.5.3.5.3.3.5.3.3.4"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.4",
+      "title": "Control format indicator",
+      "level": 3,
+      "parent_num": "5.3",
+      "full_path": "5.5.3.5.3.4"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.4.1",
+      "title": "Channel coding",
+      "level": 4,
+      "parent_num": "5.3.4",
+      "full_path": "5.5.3.5.3.4.5.3.4.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.5",
+      "title": "HARQ indicator (HI)",
+      "level": 3,
+      "parent_num": "5.3",
+      "full_path": "5.5.3.5.3.5"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.3.5.1",
+      "title": "Channel coding",
+      "level": 4,
+      "parent_num": "5.3.5",
+      "full_path": "5.5.3.5.3.5.5.3.5.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.4",
+      "title": "Sidelink transport channels and control information",
+      "level": 2,
+      "parent_num": "5",
+      "full_path": "5.5.4"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.4.1",
+      "title": "Sidelink broadcast channel",
+      "level": 3,
+      "parent_num": "5.4",
+      "full_path": "5.5.4.5.4.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.4.1.1",
+      "title": "Transport block CRC attachment",
+      "level": 4,
+      "parent_num": "5.4.1",
+      "full_path": "5.5.4.5.4.1.5.4.1.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.4.1.2",
+      "title": "Channel coding",
+      "level": 4,
+      "parent_num": "5.4.1",
+      "full_path": "5.5.4.5.4.1.5.4.1.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.4.1.3",
+      "title": "Rate matching",
+      "level": 4,
+      "parent_num": "5.4.1",
+      "full_path": "5.5.4.5.4.1.5.4.1.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.4.2",
+      "title": "Sidelink shared channel",
+      "level": 3,
+      "parent_num": "5.4",
+      "full_path": "5.5.4.5.4.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.4.3",
+      "title": "Sidelink control information",
+      "level": 3,
+      "parent_num": "5.4",
+      "full_path": "5.5.4.5.4.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.4.3.1",
+      "title": "SCI formats",
+      "level": 4,
+      "parent_num": "5.4.3",
+      "full_path": "5.5.4.5.4.3.5.4.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.4.3.1.1",
+      "title": "SCI format 0",
+      "level": 5,
+      "parent_num": "5.4.3.1",
+      "full_path": "5.5.4.5.4.3.5.4.3.1.5.4.3.1.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.4.3.1.2",
+      "title": "SCI format 1",
+      "level": 5,
+      "parent_num": "5.4.3.1",
+      "full_path": "5.5.4.5.4.3.5.4.3.1.5.4.3.1.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "5.4.4",
+      "title": "Sidelink discovery channel",
+      "level": 3,
+      "parent_num": "5.4",
+      "full_path": "5.5.4.5.4.4"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "6",
+      "title": "Narrowband IoT",
+      "level": 1,
+      "parent_num": null,
+      "full_path": "6"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "6.1",
+      "title": "Mapping to physical channels",
+      "level": 2,
+      "parent_num": "6",
+      "full_path": "6.6.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "6.2",
+      "title": "Generic procedures",
+      "level": 2,
+      "parent_num": "6",
+      "full_path": "6.6.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "6.3",
+      "title": "Uplink transport channels and control information",
+      "level": 2,
+      "parent_num": "6",
+      "full_path": "6.6.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "6.3.1",
+      "title": "Random access channel",
+      "level": 3,
+      "parent_num": "6.3",
+      "full_path": "6.6.3.6.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "6.3.2",
+      "title": "Uplink shared channel",
+      "level": 3,
+      "parent_num": "6.3",
+      "full_path": "6.6.3.6.3.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "6.3.3",
+      "title": "Uplink control information on NPUSCH without UL-SCH data",
+      "level": 3,
+      "parent_num": "6.3",
+      "full_path": "6.6.3.6.3.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "6.3.4",
+      "title": "Scheduling request",
+      "level": 3,
+      "parent_num": "6.3",
+      "full_path": "6.6.3.6.3.4"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "6.4",
+      "title": "Downlink transport channels and control information",
+      "level": 2,
+      "parent_num": "6",
+      "full_path": "6.6.4"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "6.4.1",
+      "title": "Broadcast channel",
+      "level": 3,
+      "parent_num": "6.4",
+      "full_path": "6.6.4.6.4.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "6.4.2",
+      "title": "Downlink shared channel and Paging channel",
+      "level": 3,
+      "parent_num": "6.4",
+      "full_path": "6.6.4.6.4.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "6.4.3",
+      "title": "Downlink control information",
+      "level": 3,
+      "parent_num": "6.4",
+      "full_path": "6.6.4.6.4.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "6.4.3.1",
+      "title": "DCI Format N0",
+      "level": 4,
+      "parent_num": "6.4.3",
+      "full_path": "6.6.4.6.4.3.6.4.3.1"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "6.4.3.2",
+      "title": "DCI Format N1",
+      "level": 4,
+      "parent_num": "6.4.3",
+      "full_path": "6.6.4.6.4.3.6.4.3.2"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "6.4.3.3",
+      "title": "DCI Format N2",
+      "level": 4,
+      "parent_num": "6.4.3",
+      "full_path": "6.6.4.6.4.3.6.4.3.3"
+    },
+    {
+      "spec_id": "36.212",
+      "num": "",
+      "title": "Annex A (informative):\\",
+      "level": 8,
+      "parent_num": "6.4.3.3",
+      "full_path": "6.6.4.6.4.3.6.4.3.3"
+    }
+  ],
+  "requirements": [],
+  "procedures": [],
+  "concepts": [],
+  "cross_references": [
+    {
+      "from_spec_id": "36.212",
+      "from_section": "",
+      "to_spec_id": "21.905",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "",
+      "to_spec_id": "36.211",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "",
+      "to_spec_id": "36.213",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "",
+      "to_spec_id": "36.306",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "",
+      "to_spec_id": "37.213",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "3.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.1.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.1",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.1",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.1.2.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.1",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.1",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.1.1.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.1",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.1",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.1",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.1.2.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.1",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.1",
+      "to_spec_id": "36.212",
+      "to_section": "7.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.1",
+      "to_spec_id": "36.212",
+      "to_section": "7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.1",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.2.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.1",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.1",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.2.2.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.1",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.1",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.2.1.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.1",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.1",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.1",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.2.2.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "6.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.2.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.3.2.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.1.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.5.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.2.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "4.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.2.1.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.6.4.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.6.5.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.6.4.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.6.5.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "4.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.2.1.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.6.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.6.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.6.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.6.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.3.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.3.3.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.6.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.6.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "10.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "10.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "10.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.2.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.3.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "10.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.2.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.4.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.4.1.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "10.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "10.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "10.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.4.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "10.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.3.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.3.3.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.4.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.4.1.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "7.2.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.6.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.6.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.6.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.6.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.3.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.3.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "4.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.2.1.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.6.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.2.8.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.3.1.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.2.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.2.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.3.2.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.1.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.5.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.3.3.1.5",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.2.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "9.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.2.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.0",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.0",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "13",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.2.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "4.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "4.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.0",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.0",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "13",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.0",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.2.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "4.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "4.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.3.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.0",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.2.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "10.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.3.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "10.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "10.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "10.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.8.1.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.8",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "13",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "13",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.0",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.5",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "10.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.3.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.3.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "10.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "10.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.3.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.10.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "10.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.10.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.10.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.10.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "10.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.10.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.10.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.10.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "10.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.2.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.2.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.0",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.0",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "13",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.2.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "4.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "4.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.0",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.0",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "13",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.0",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.2.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "4.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "4.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "14.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "14.1.1.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "14.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "14.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.3.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.5",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "9.1.5.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "4.2.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.0",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "9.1.5",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.3.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.0",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.2.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "9.1.5.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "4.2.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.0",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "9.1.5",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.0",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.4.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.2.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.2.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.11",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "10.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.8",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "9.1.5",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.4.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.2.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.2.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.11",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "10.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.8",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "9.1.5",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.8",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.11",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "9.1.5",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.2.1.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.2.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.2.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.2.1.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.2.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.6.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.5.2.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.6.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "7.1.7",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "10.1.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.10.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.10.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.10.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "8.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.10.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "6.10.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.3.1.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.2.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "6.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.3.1.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.2.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "9.6.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "5.3.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "9.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "5.3.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "14.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "8.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "8.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "14.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "14.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "14.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "4.4.5.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "14.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "14.1.1.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "14.1.1.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "14.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "14.2.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "5.3.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "5.4",
+      "to_spec_id": "36.212",
+      "to_section": "9.5.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.2",
+      "to_spec_id": "36.212",
+      "to_section": "5.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.2",
+      "to_spec_id": "36.212",
+      "to_section": "6.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.3",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.4.1.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.3",
+      "to_spec_id": "36.212",
+      "to_section": "10.1.2.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "5.3.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "10.2.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "10.2.4.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "5.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "5.3.3.",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.5.1.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.6.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.1.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.5.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.5.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.5.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.5.1.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.5.1.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.5.1.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.5",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "5.8",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.3.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.3.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.3.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.4.1",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.4.1.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.4.1.5",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.4.1.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.4.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.4",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "5.8",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.4.1.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.4.1.5",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.4.1.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "16.6",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.331",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "5.3.3.1.22",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.212",
+      "from_section": "6.4",
+      "to_spec_id": "36.212",
+      "to_section": "5.3.3.1.23",
+      "ref_type": "internal_section"
+    }
+  ]
+}

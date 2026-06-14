@@ -1,0 +1,24 @@
+# Pi Agent configuration
+# Endpoint and model are normally read from environment variables (.env).
+# This file holds defaults and prompt paths only.
+
+[model]
+default = "qwen3:30b-a3b"
+
+[endpoints]
+# Read from env: OLLAMA_ENDPOINT
+# Example: http://192.168.1.100:11434
+
+[prompts]
+ingest_spec = "pi-agent/prompts/ingest_spec.md"
+update_concept = "pi-agent/prompts/update_concept.md"
+lint_wiki = "pi-agent/prompts/lint_wiki.md"
+generate_comparison = "pi-agent/prompts/generate_comparison.md"
+
+[skills]
+3gpp_spec_format = "pi-agent/skills/3gpp-spec-format.md"
+wiki_maintenance = "pi-agent/skills/wiki-maintenance.md"
+
+[timeouts]
+default_seconds = 600
+health_check_seconds = 10

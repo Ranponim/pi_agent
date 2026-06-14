@@ -1,0 +1,173 @@
+{
+  "36.300": {
+    "version": "10",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/36_series/36.300/36300-j10.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "1b932f973617d768b1c3697e82713c41993abf1129c668e6968580e796fe8340",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  },
+  "36.211": {
+    "version": "30",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/36_series/36.211/36211-j30.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "af3ac3f61d58141b9e103d73061d2c1c7f565306f8b77d35cee7b9bea1b65674",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  },
+  "36.212": {
+    "version": "30",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/36_series/36.212/36212-j30.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "3ebee890df014b93c2587649edfc66dd5e5cb0ba883f4423c6df843eb020b83d",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  },
+  "36.213": {
+    "version": "30",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/36_series/36.213/36213-j30.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "e3b31f5ca6ef8ef44b6776f92d8672cc242612de6efe7060a76a5f740ec8c720",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  },
+  "36.214": {
+    "version": "00",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/36_series/36.214/36214-j00.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "6facb08cf3a8dd076883b0e0179add480cf2bc6ddeb0ce13c934066ceb58d38b",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  },
+  "36.321": {
+    "version": "20",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/36_series/36.321/36321-j20.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "7825b44290f1954342bb071f6c4838f01ce94cc0dbbfd2236a9a8d85054d35df",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  },
+  "36.322": {
+    "version": "00",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/36_series/36.322/36322-j00.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "20641ecc8bea1d01478d506302c540a95df0b723ce9bf0d12e7d4182ee5136e3",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  },
+  "36.323": {
+    "version": "00",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/36_series/36.323/36323-j00.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "71d27746d110cbf7493667496101eb1d1ee75b8a0c4d95354aecaa277e2f3444",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  },
+  "36.331": {
+    "version": "21",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/36_series/36.331/36331-j21.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "d27f03fe8c96cebac6800e6084dbd9c06f1a6e22e60498846101365ac5803af2",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  },
+  "37.324": {
+    "version": "00",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/37_series/37.324/37324-j00.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "180e7e665cb8367da18afa4ae34048209ee2b51bacc83abb2b830de5033b16b4",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  },
+  "38.300": {
+    "version": "20",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.300/38300-j20.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "ba5ccb225f1e3e3d313234ca0453a9ec668fc93bb6281dc3e06cb8e4a05a63dd",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  },
+  "38.211": {
+    "version": "30",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.211/38211-j30.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "25057c79cb0fa95e7f0e5da199459fa724dda6d129b6aa099b6ea8653d34b8b4",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  },
+  "38.212": {
+    "version": "30",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.212/38212-j30.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "d4b6f1d43946d4356efca1a90c2ee41e235e37171b638bc871173d122bf70a0d",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  },
+  "38.213": {
+    "version": "30",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.213/38213-j30.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "38f882ed4b00dbe2fac0c8a8e6c52b5ff444e14eb83bec2c440d45f247258b3f",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  },
+  "38.214": {
+    "version": "30",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.214/38214-j30.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "b8d90206d40e2a8c020334a603c2f65c56ca92eab5e92a515e57ee596a2b1d65",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  },
+  "38.321": {
+    "version": "20",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.321/38321-j20.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "cd916b7097a3ee1d6ba762d6bd98df30ba74a98c44519b0532d3fdb76f4f1313",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  },
+  "38.322": {
+    "version": "20",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.322/38322-j20.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "42a89be45950fafa07df086453a22441953a10388d29e39712b4aab9eb2d7008",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  },
+  "38.323": {
+    "version": "10",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.323/38323-j10.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "52756f0db2c24e5f09d7a1e536984be0c51b15168b5758ba5229f35cd3e35b01",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  },
+  "38.331": {
+    "version": "20",
+    "release_date": "2026-06-14",
+    "source_url": "https://www.3gpp.org/ftp/Specs/archive/38_series/38.331/38331-j20.zip",
+    "download_date": "2026-06-14",
+    "page_count": 0,
+    "sha256": "76839899b1c0480fbe03437cf70675e5723616b744b2afc5389be050ce0d4633",
+    "note": "Real 3GPP spec from 3GPP FTP"
+  }
+}

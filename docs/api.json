@@ -1,0 +1,168 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "3GPP Dashboard API",
+    "version": "v12",
+    "description": "JSON API for 3GPP Knowledge Graph and LLM Wiki. Same data, two views: structural (Neo4j) and interpretive (LLM Wiki). 19 specs ingested, 385 nodes, 367 edges, 26 real wiki pages."
+  },
+  "servers": [
+    { "url": "http://127.0.0.1:5001", "description": "Local dev" }
+  ],
+  "paths": {
+    "/health": {
+      "get": {
+        "summary": "Detailed health probe (Neo4j + Ollama + dashboard)",
+        "responses": {
+          "200": {
+            "description": "Health status JSON",
+            "content": { "application/json": { "schema": { "type": "object" } } }
+          }
+        }
+      }
+    },
+    "/metrics": {
+      "get": {
+        "summary": "Prometheus metrics endpoint",
+        "responses": {
+          "200": {
+            "description": "Prometheus text format",
+            "content": { "text/plain": { "schema": { "type": "string" } } }
+          }
+        }
+      }
+    },
+    "/stats": {
+      "get": {
+        "summary": "Graph counts + recent wiki operations",
+        "responses": { "200": { "description": "Summary JSON" } }
+      }
+    },
+    "/api/summary": {
+      "get": {
+        "summary": "Single JSON: version + graph counts + wiki stats + endpoint list",
+        "responses": { "200": { "description": "Summary JSON" } }
+      }
+    },
+    "/sitemap": {
+      "get": {
+        "summary": "XML sitemap for SEO",
+        "responses": { "200": { "description": "Sitemap XML" } }
+      }
+    },
+    "/robots": {
+      "get": {
+        "summary": "Robots.txt with Sitemap pointer",
+        "responses": { "200": { "description": "Plain text" } }
+      }
+    },
+    "/api/specs/{spec_id}": {
+      "get": {
+        "summary": "Spec detail (sections, requirements, concepts)",
+        "parameters": [
+          { "name": "spec_id", "in": "path", "required": true, "schema": { "type": "string" } }
+        ],
+        "responses": {
+          "200": { "description": "Spec data" },
+          "404": { "description": "Spec not found" }
+        }
+      }
+    },
+    "/api/concepts/{name}": {
+      "get": {
+        "summary": "Concept detail (definition + defined_in)",
+        "parameters": [
+          { "name": "name", "in": "path", "required": true, "schema": { "type": "string" } }
+        ],
+        "responses": {
+          "200": { "description": "Concept data" },
+          "404": { "description": "Concept not found" }
+        }
+      }
+    },
+    "/api/wiki/search": {
+      "get": {
+        "summary": "Full-text search across wiki pages",
+        "parameters": [
+          { "name": "q", "in": "query", "required": true, "schema": { "type": "string" } },
+          { "name": "limit", "in": "query", "schema": { "type": "integer", "default": 10 } }
+        ],
+        "responses": { "200": { "description": "Search results" } }
+      }
+    },
+    "/api/wiki/stream": {
+      "get": {
+        "summary": "SSE stream of LLM answer",
+        "parameters": [
+          { "name": "q", "in": "query", "required": true, "schema": { "type": "string" } }
+        ],
+        "responses": {
+          "200": {
+            "description": "SSE stream",
+            "content": { "text/event-stream": { "schema": { "type": "string" } } }
+          }
+        }
+      }
+    },
+    "/api/wiki/file": {
+      "get": {
+        "summary": "Raw wiki file (plain text view-source)",
+        "parameters": [
+          { "name": "path", "in": "query", "required": true, "schema": { "type": "string" } }
+        ],
+        "responses": { "200": { "description": "Raw text" } }
+      }
+    },
+    "/api/concepts-diff": {
+      "get": {
+        "summary": "JSON concept diff between two specs",
+        "parameters": [
+          { "name": "lte", "in": "query", "schema": { "type": "string", "default": "36.331" } },
+          { "name": "nr", "in": "query", "schema": { "type": "string", "default": "38.331" } }
+        ],
+        "responses": { "200": { "description": "Diff JSON" } }
+      }
+    },
+    "/api/procedures": {
+      "get": {
+        "summary": "List all procedures",
+        "parameters": [
+          { "name": "spec", "in": "query", "schema": { "type": "string" } }
+        ],
+        "responses": { "200": { "description": "Procedure list" } }
+      }
+    },
+    "/api/procedures/{proc_id}": {
+      "get": {
+        "summary": "Procedure detail",
+        "parameters": [
+          { "name": "proc_id", "in": "path", "required": true, "schema": { "type": "string" } }
+        ],
+        "responses": { "200": { "description": "Procedure data" } }
+      }
+    },
+    "/api/specs": {
+      "get": {
+        "summary": "List all specs (filterable by series)",
+        "parameters": [
+          { "name": "series", "in": "query", "schema": { "type": "string" } }
+        ],
+        "responses": { "200": { "description": "Spec list" } }
+      }
+    },
+    "/api/concepts": {
+      "get": {
+        "summary": "List all concepts",
+        "parameters": [
+          { "name": "limit", "in": "query", "schema": { "type": "integer", "default": 100 } }
+        ],
+        "responses": { "200": { "description": "Concept list" } }
+      }
+    },
+    "/api/graph.json": {
+      "get": {
+        "summary": "Full graph in D3.js / vis.js / cytoscape format",
+        "responses": { "200": { "description": "D3-compatible graph JSON" } }
+      }
+    }
+  }
+}

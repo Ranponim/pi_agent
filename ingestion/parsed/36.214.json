@@ -1,0 +1,808 @@
+{
+  "spec_id": "36.214",
+  "version": "g00",
+  "title": "References",
+  "sections": [
+    {
+      "spec_id": "36.214",
+      "num": "2",
+      "title": "References",
+      "level": 1,
+      "parent_num": null,
+      "full_path": "2"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "3",
+      "title": "Definitions, symbols and abbreviations",
+      "level": 1,
+      "parent_num": null,
+      "full_path": "3"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "3.1",
+      "title": "Definitions",
+      "level": 2,
+      "parent_num": "3",
+      "full_path": "3.3.1"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "3.2",
+      "title": "Symbols",
+      "level": 2,
+      "parent_num": "3",
+      "full_path": "3.3.2"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "3.3",
+      "title": "Abbreviations",
+      "level": 2,
+      "parent_num": "3",
+      "full_path": "3.3.3"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "4",
+      "title": "Control of UE/E-UTRAN measurements",
+      "level": 1,
+      "parent_num": null,
+      "full_path": "4"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5",
+      "title": "Measurement capabilities for E-UTRA",
+      "level": 1,
+      "parent_num": null,
+      "full_path": "5"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1",
+      "title": "UE measurement capabilities",
+      "level": 2,
+      "parent_num": "5",
+      "full_path": "5.5.1"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.1",
+      "title": "Reference Signal Received Power (RSRP)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.1"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.2",
+      "title": "Void",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.2"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.3",
+      "title": "Reference Signal Received Quality (RSRQ)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.3"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.4",
+      "title": "UTRA FDD CPICH RSCP",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.4"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.5",
+      "title": "UTRA FDD carrier RSSI",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.5"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.6",
+      "title": "UTRA FDD CPICH Ec/No",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.6"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.7",
+      "title": "GSM carrier RSSI",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.7"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.8",
+      "title": "Void",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.8"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.9",
+      "title": "UTRA TDD P-CCPCH RSCP",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.9"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.10",
+      "title": "CDMA2000 1x RTT Pilot Strength",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.10"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.11",
+      "title": "CDMA2000 HRPD Pilot Strength",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.11"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.12",
+      "title": "Reference signal time difference (RSTD)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.12"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.13",
+      "title": "UE GNSS Timing of Cell Frames for UE positioning",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.13"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.14",
+      "title": "UE GNSS code measurements",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.14"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "",
+      "title": "5.1.14A UE GNSS carrier phase measurements",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.15",
+      "title": "UE Rx – Tx time difference",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.15"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.16",
+      "title": "IEEE 802.11 WLAN RSSI",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.16"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.17",
+      "title": "MBSFN Reference Signal Received Power (MBSFN RSRP)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.17"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.18",
+      "title": "MBSFN Reference Signal Received Quality (MBSFN RSRQ)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.18"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.19",
+      "title": "Multicast Channel Block Error Rate (MCH BLER)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.19"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.20",
+      "title": "CSI Reference Signal Received Power (CSI-RSRP)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.20"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.21",
+      "title": "Sidelink Reference Signal Received Power (S-RSRP)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.21"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.22",
+      "title": "Sidelink Discovery Reference Signal Received Power (SD-RSRP)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.22"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.23",
+      "title": "Reference signal-signal to noise and interference ratio (RS-SINR)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.23"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.24",
+      "title": "Received Signal Strength Indicator (RSSI)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.24"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.25",
+      "title": "SFN and subframe timing difference (SSTD)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.25"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.26",
+      "title": "Narrowband Reference Signal Received Power (NRSRP)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.26"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.27",
+      "title": "Narrowband Reference Signal Received Quality (NRSRQ)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.27"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.28",
+      "title": "Sidelink Received Signal Strength Indicator (S-RSSI)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.28"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.29",
+      "title": "PSSCH Reference Signal Received Power (PSSCH-RSRP)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.29"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.30",
+      "title": "Channel busy ratio (CBR)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.30"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.31",
+      "title": "Channel occupancy ratio (CR)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.31"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.32",
+      "title": "NR SS reference signal received power (NR-SS-RSRP)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.32"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.33",
+      "title": "NR SS reference signal received quality (NR-SS-RSRQ)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.33"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.34",
+      "title": "SFN and frame timing difference (SFTD)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.34"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.1.35",
+      "title": "NR SS signal-to-noise and interference ratio (NR-SS-SINR)",
+      "level": 3,
+      "parent_num": "5.1",
+      "full_path": "5.5.1.5.1.35"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.2",
+      "title": "E-UTRAN measurement abilities",
+      "level": 2,
+      "parent_num": "5",
+      "full_path": "5.5.2"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.2.1",
+      "title": "DL RS TX power",
+      "level": 3,
+      "parent_num": "5.2",
+      "full_path": "5.5.2.5.2.1"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.2.2",
+      "title": "Received Interference Power",
+      "level": 3,
+      "parent_num": "5.2",
+      "full_path": "5.5.2.5.2.2"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.2.3",
+      "title": "Thermal noise power",
+      "level": 3,
+      "parent_num": "5.2",
+      "full_path": "5.5.2.5.2.3"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.2.4",
+      "title": "Timing advance (T<sub>ADV</sub>)",
+      "level": 3,
+      "parent_num": "5.2",
+      "full_path": "5.5.2.5.2.4"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.2.5",
+      "title": "eNB Rx – Tx time difference",
+      "level": 3,
+      "parent_num": "5.2",
+      "full_path": "5.5.2.5.2.5"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.2.6",
+      "title": "E-UTRAN GNSS Timing of Cell Frames for UE positioning",
+      "level": 3,
+      "parent_num": "5.2",
+      "full_path": "5.5.2.5.2.6"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.2.7",
+      "title": "Angle of Arrival (AoA)",
+      "level": 3,
+      "parent_num": "5.2",
+      "full_path": "5.5.2.5.2.7"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "5.2.8",
+      "title": "UL Relative Time of Arrival (T<sub>UL-RTOA</sub>)",
+      "level": 3,
+      "parent_num": "5.2",
+      "full_path": "5.5.2.5.2.8"
+    },
+    {
+      "spec_id": "36.214",
+      "num": "",
+      "title": "\\",
+      "level": 8,
+      "parent_num": "5.2.8",
+      "full_path": "5.5.2.5.2.8"
+    }
+  ],
+  "requirements": [],
+  "procedures": [],
+  "concepts": [],
+  "cross_references": [
+    {
+      "from_spec_id": "36.214",
+      "from_section": "",
+      "to_spec_id": "21.905",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "",
+      "to_spec_id": "36.201",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "",
+      "to_spec_id": "36.211",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "",
+      "to_spec_id": "36.212",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "",
+      "to_spec_id": "36.213",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "",
+      "to_spec_id": "36.321",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "",
+      "to_spec_id": "36.331",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "",
+      "to_spec_id": "36.104",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "",
+      "to_spec_id": "36.355",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "",
+      "to_spec_id": "36.455",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "",
+      "to_spec_id": "36.459",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "",
+      "to_spec_id": "36.111",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "",
+      "to_spec_id": "36.304",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "",
+      "to_spec_id": "38.213",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "",
+      "to_spec_id": "38.133",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "",
+      "to_spec_id": "37.105",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "",
+      "to_spec_id": "36.108",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "3.1",
+      "to_spec_id": "21.905",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "3.1",
+      "to_spec_id": "21.905",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "3.3",
+      "to_spec_id": "21.905",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "3.3",
+      "to_spec_id": "21.905",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "3.3",
+      "to_spec_id": "36.214",
+      "to_section": "5",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.1",
+      "to_spec_id": "36.211",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.1",
+      "to_spec_id": "36.214",
+      "to_section": "2.6.6.2.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.1",
+      "to_spec_id": "36.214",
+      "to_section": "8.7.6.1.2.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.1",
+      "to_spec_id": "36.211",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.1",
+      "to_spec_id": "36.211",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.1",
+      "to_spec_id": "36.211",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.1",
+      "to_spec_id": "36.211",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.1",
+      "to_spec_id": "36.214",
+      "to_section": "16.2.2",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.1",
+      "to_spec_id": "38.213",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "36.211",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "36.108",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "36.214",
+      "to_section": "4.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "36.108",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "36.214",
+      "to_section": "4.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "36.211",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "36.211",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "36.108",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "36.214",
+      "to_section": "4.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "36.108",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "36.214",
+      "to_section": "4.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "36.108",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "36.214",
+      "to_section": "4.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "36.108",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "36.214",
+      "to_section": "4.3",
+      "ref_type": "internal_section"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "36.104",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "37.105",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "37.105",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "36.104",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "37.105",
+      "to_section": null,
+      "ref_type": "external_spec"
+    },
+    {
+      "from_spec_id": "36.214",
+      "from_section": "5.2",
+      "to_spec_id": "37.105",
+      "to_section": null,
+      "ref_type": "external_spec"
+    }
+  ]
+}

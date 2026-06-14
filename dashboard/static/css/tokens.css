@@ -1,0 +1,229 @@
+/* Stitch Design Tokens — Google Material 3-aligned
+ * Extracted from https://stitch.withgoogle.com/projects/13016609926857402628
+ * Applied as CSS custom properties for use across the dashboard.
+ */
+
+:root {
+  /* ─── Color: Primary ─────────────────────────────────────── */
+  --color-primary: #1a73e8;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #d3e3fd;
+  --color-on-primary-container: #001c38;
+
+  /* ─── Color: Secondary ───────────────────────────────────── */
+  --color-secondary: #5f6368;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #e1e3e1;
+  --color-on-secondary-container: #1e1f24;
+
+  /* ─── Color: Surface (background) ───────────────────────── */
+  --color-surface: #ffffff;
+  --color-on-surface: #202124;
+  --color-surface-variant: #f1f3f4;
+  --color-on-surface-variant: #5f6368;
+  --color-surface-container: #fafbfc;
+  --color-surface-container-high: #ffffff;
+
+  /* ─── Color: Status ──────────────────────────────────────── */
+  --color-error: #d93025;
+  --color-on-error: #ffffff;
+  --color-warning: #f9ab00;
+  --color-success: #1e8e3e;
+  --color-info: #1a73e8;
+
+  /* ─── Color: Outline ─────────────────────────────────────── */
+  --color-outline: #dadce0;
+  --color-outline-variant: #e8eaed;
+
+  /* ─── Typography ─────────────────────────────────────────── */
+  --font-display: 'Google Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body: 'Roboto', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Roboto Mono', 'JetBrains Mono', 'Courier New', monospace;
+
+  /* Type scale (Material 3-aligned) */
+  --text-display-large: 57px;
+  --text-display-medium: 45px;
+  --text-display-small: 36px;
+  --text-headline-large: 32px;
+  --text-headline-medium: 28px;
+  --text-headline-small: 24px;
+  --text-title-large: 22px;
+  --text-title-medium: 16px;
+  --text-title-small: 14px;
+  --text-body-large: 16px;
+  --text-body-medium: 14px;
+  --text-body-small: 12px;
+  --text-label-large: 14px;
+  --text-label-medium: 12px;
+  --text-label-small: 11px;
+
+  /* ─── Spacing (4dp grid) ─────────────────────────────────── */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* ─── Radius ─────────────────────────────────────────────── */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* ─── Elevation (shadows) ────────────────────────────────── */
+  --elevation-0: none;
+  --elevation-1: 0 1px 2px rgba(60, 64, 67, 0.1), 0 1px 3px rgba(60, 64, 67, 0.05);
+  --elevation-2: 0 1px 2px rgba(60, 64, 67, 0.1), 0 2px 6px rgba(60, 64, 67, 0.08);
+  --elevation-3: 0 1px 3px rgba(60, 64, 67, 0.12), 0 4px 8px rgba(60, 64, 67, 0.08);
+  --elevation-4: 0 2px 3px rgba(60, 64, 67, 0.12), 0 6px 10px rgba(60, 64, 67, 0.10);
+
+  /* ─── Motion ─────────────────────────────────────────────── */
+  --motion-fast: 150ms;
+  --motion-medium: 250ms;
+  --motion-slow: 400ms;
+  --easing-standard: cubic-bezier(0.4, 0.0, 0.2, 1);
+  --easing-emphasized: cubic-bezier(0.2, 0.0, 0, 1);
+}
+
+/* ─── Base resets ──────────────────────────────────────────── */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-body-large);
+  line-height: 1.5;
+  color: var(--color-on-surface);
+  background: var(--color-surface-variant);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  margin: 0 0 var(--space-3) 0;
+}
+
+h1 { font-size: var(--text-headline-large); }
+h2 { font-size: var(--text-headline-small); }
+h3 { font-size: var(--text-title-large); }
+
+code, pre {
+  font-family: var(--font-mono);
+  font-size: var(--text-body-small);
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ─── Component patterns ───────────────────────────────────── */
+.stitch-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--elevation-1);
+  transition: box-shadow var(--motion-fast) var(--easing-standard);
+}
+
+.stitch-card:hover {
+  box-shadow: var(--elevation-2);
+}
+
+.stitch-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-3) var(--space-6);
+  border-radius: var(--radius-full);
+  border: none;
+  font-family: var(--font-label-large);
+  font-weight: 500;
+  font-size: var(--text-label-large);
+  cursor: pointer;
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  transition: background var(--motion-fast) var(--easing-standard);
+}
+
+.stitch-button:hover {
+  background: #1765c8;
+}
+
+.stitch-button-secondary {
+  background: transparent;
+  color: var(--color-primary);
+  border: 1px solid var(--color-outline);
+}
+
+.stitch-button-secondary:hover {
+  background: var(--color-primary-container);
+}
+
+.stitch-chip {
+  display: inline-block;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--color-secondary-container);
+  color: var(--color-on-secondary-container);
+  font-size: var(--text-label-small);
+  font-weight: 500;
+}
+
+/* ─── Two-column compare layout ────────────────────────────── */
+.compare-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+@media (max-width: 768px) {
+  .compare-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ─── Streaming LLM response area ──────────────────────────── */
+.llm-stream {
+  font-family: var(--font-body);
+  font-size: var(--text-body-large);
+  line-height: 1.7;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.llm-stream.loading {
+  opacity: 0.6;
+}
+
+.llm-stream.loading::after {
+  content: "▍";
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* ─── Graph viz container ─────────────────────────────────── */
+.graph-container {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  min-height: 500px;
+  border: 1px solid var(--color-outline-variant);
+}

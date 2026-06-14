@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Env / secrets
+.env
+
+# Data (large, regenerable)
+neo4j-data/
+.work/
+# raw/**.md — keep .docx for re-conversion, ignore converted MD
+raw/**/*.md
+raw/**/converted-*.md
+
+# Build artifacts
+dashboard/static/css/tailwind.css.bak
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+.sesskey
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Test
+.pytest_cache/
+.coverage
+htmlcov/
