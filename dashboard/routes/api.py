@@ -47,4 +47,4 @@ async def stream_wiki_answer(question: str):
         chunk_count += 1
         html = chunk.replace("&", "&amp;").replace("<", "&lt;").replace("\n", "<br>")
         yield f"event: message\ndata: <span>{html}</span>\n\n"
-    yield f"event: done\ndata: <span class='text-xs text-gray-500'>({chunk_count} chunks)</span>\n\n"
+    yield f"event: done\ndata: <span class='text-xs text-on-surface-variant'>({chunk_count} chunks)</span>\n\n"

@@ -1,12 +1,24 @@
-// Cytoscape.js initialization for /graph/impact
-// Loads graph data from window.IMPACT_DATA and renders force-directed visualization.
+// Cytoscape.js initialization for /graph/* — Stitch "Clinical Futurity" palette
 
 (function() {
   const data = window.IMPACT_DATA;
   if (!data || !data.nodes || data.nodes.length === 0) {
-    document.getElementById('cy').innerHTML = '<p class="text-gray-500 p-4">No impact data available.</p>';
+    const el = document.getElementById('cy');
+    if (el) el.innerHTML = '<p class="text-on-surface-variant p-4 font-mono text-xs">No impact data available.</p>';
     return;
   }
+
+  const PALETTE = {
+    spec:        '#00f0ff',
+    section:     '#cf5cff',
+    requirement: '#00fa64',
+    concept:     '#dbfcff',
+  };
+  const TEXT       = '#d9dde7';
+  const BORDER     = '#313540';
+  const EDGE       = '#404756';
+  const ACCENT     = '#00f0ff';
+  const HALO       = '#0f131d';
 
   const cy = cytoscape({
     container: document.getElementById('cy'),
@@ -19,8 +31,7 @@
         selector: 'node',
         style: {
           'background-color': function(ele) {
-            const colors = { spec: '#1a73e8', section: '#34a853', requirement: '#ea4335', concept: '#fbbc04' };
-            return colors[ele.data('type')] || '#888';
+            return PALETTE[ele.data('type')] || BORDER;
           },
           'label': 'data(label)',
           'font-size': '10px',
@@ -32,8 +43,11 @@
           'height': '40px',
           'shape': 'round-rectangle',
           'border-width': 1,
-          'border-color': '#202124',
-          'color': '#202124'
+          'border-color': BORDER,
+          'color': TEXT,
+          'text-outline-color': HALO,
+          'text-outline-width': 2,
+          'font-family': 'JetBrains Mono, monospace'
         }
       },
       {
@@ -41,22 +55,27 @@
         style: {
           'curve-style': 'bezier',
           'target-arrow-shape': 'triangle',
-          'line-color': '#5f6368',
-          'target-arrow-color': '#5f6368',
+          'line-color': EDGE,
+          'target-arrow-color': EDGE,
           'width': 1.5,
           'opacity': 0.6,
           'label': 'data(label)',
           'font-size': '8px',
-          'color': '#5f6368',
+          'color': TEXT,
           'text-rotation': 'autorotate',
-          'text-background-color': '#fff',
-          'text-background-opacity': 0.8,
-          'text-background-padding': '2px'
+          'text-background-color': '#1a1f2c',
+          'text-background-opacity': 0.85,
+          'text-background-padding': '2px',
+          'font-family': 'JetBrains Mono, monospace'
         }
       },
       {
         selector: 'node:selected',
-        style: { 'border-width': 3, 'border-color': '#1a73e8' }
+        style: { 'border-width': 3, 'border-color': ACCENT, 'box-shadow': '0 0 15px rgba(0,240,255,0.3)' }
+      },
+      {
+        selector: 'node:hover',
+        style: { 'border-width': 2, 'border-color': ACCENT }
       }
     ],
     layout: {
@@ -71,12 +90,21 @@
 
   cy.on('tap', 'node', function(evt) {
     const node = evt.target;
-    document.getElementById('node-info').innerHTML =
-      '<strong>' + node.data('label') + '</strong><br>' +
-      '<span class="text-xs text-gray-500">type: ' + node.data('type') + '</span><br>' +
-      '<span class="text-xs text-gray-500">id: ' + node.data('id') + '</span>';
+    const info = document.getElementById('node-info');
+    if (info) {
+      info.innerHTML =
+        '<div class="glass-card p-4 mt-3">' +
+          '<div class="label-caps text-primary mb-1">Selected node</div>' +
+          '<div class="font-mono text-base text-on-surface font-semibold">' + node.data('label') + '</div>' +
+          '<div class="font-mono text-xs text-on-surface-variant mt-2">type: ' + node.data('type') + '</div>' +
+          '<div class="font-mono text-xs text-on-surface-variant">id: ' + node.data('id') + '</div>' +
+        '</div>';
+    }
   });
 
-  document.getElementById('cy-stats').textContent =
-    data.nodes.length + ' nodes, ' + data.edges.length + ' edges';
+  const stats = document.getElementById('cy-stats');
+  if (stats) {
+    stats.textContent = data.nodes.length + ' nodes, ' + data.edges.length + ' edges';
+    stats.className = 'font-mono text-xs text-on-surface-variant';
+  }
 })();

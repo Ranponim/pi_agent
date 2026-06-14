@@ -14,7 +14,7 @@ def render_compare(question: str = "") -> str:
     return str(_layout(
         "Compare",
         H1("Compare: GraphDB ↔ LLM Wiki", cls="text-3xl font-bold mb-4"),
-        P("Ask a question; the left side queries Neo4j, the right side streams from the LLM Wiki.", cls="mb-6 text-gray-700"),
+        P("Ask a question; the left side queries Neo4j, the right side streams from the LLM Wiki.", cls="mb-6 text-on-surface"),
         Form(
             Input(
                 type="text",
@@ -59,7 +59,7 @@ def _compare_grid(question: str) -> Div:
 
 def _graphdb_view(question: str) -> str:
     if not question:
-        return P("Type a question and click Compare.", cls="text-gray-500 italic")
+        return P("Type a question and click Compare.", cls="text-on-surface-variant italic")
     q_l = question.lower()
     if "harq" in q_l:
         return _render_harq_graphdb()
@@ -82,12 +82,12 @@ def _render_harq_graphdb() -> str:
         """
     )
     if not rows:
-        return P("No HARQ-related concepts found in the graph yet.", cls="text-gray-500")
+        return P("No HARQ-related concepts found in the graph yet.", cls="text-on-surface-variant")
     items = []
     for r in rows:
         items.append(P(
             Span(r["name"], cls="font-mono font-bold"),
-            Span(" — defined in: " + ", ".join(r["defined_in"]) if r["defined_in"] else " (no specs)", cls="text-gray-600"),
+            Span(" — defined in: " + ", ".join(r["defined_in"]) if r["defined_in"] else " (no specs)", cls="text-on-surface-variant"),
         ))
         if r["definition"]:
             items.append(P(r["definition"], cls="text-sm italic ml-4"))
@@ -113,14 +113,14 @@ def _render_section_specifies_graphdb(question: str) -> str:
         {"spec": spec_id, "num": section_num},
     )
     if not rows:
-        return P(f"Section {spec_id} §{section_num} not found in graph.", cls="text-gray-500")
+        return P(f"Section {spec_id} §{section_num} not found in graph.", cls="text-on-surface-variant")
     row = rows[0]
     items = [H3(f"{spec_id} §{section_num}: {row['title']}", cls="text-lg font-semibold mb-2")]
-    items.append(P(f"{len([t for t in row['requirements'] if t])} requirements in this section:", cls="text-sm text-gray-600"))
+    items.append(P(f"{len([t for t in row['requirements'] if t])} requirements in this section:", cls="text-sm text-on-surface-variant"))
     for txt in [t for t in row["requirements"] if t][:10]:
         items.append(P(t, cls="text-sm ml-4"))
     if row["concept_count"]:
-        items.append(P(f"{row['concept_count']} concepts touch this section.", cls="text-sm text-gray-600 mt-2"))
+        items.append(P(f"{row['concept_count']} concepts touch this section.", cls="text-sm text-on-surface-variant mt-2"))
     return Div(*items)
 
 
@@ -132,7 +132,7 @@ def _render_impact_graphdb(question: str) -> str:
     req_id = f"REQ-{m.group(1)}"
     result = neo4j_client.impact_analysis(req_id)
     if not result.get("found"):
-        return P(f"Requirement {req_id} not found in graph.", cls="text-gray-500")
+        return P(f"Requirement {req_id} not found in graph.", cls="text-on-surface-variant")
     items = [
         H3(f"Impact analysis: {req_id}", cls="text-lg font-semibold"),
         P(result["text"], cls="text-sm italic mb-3"),
@@ -152,11 +152,11 @@ def _render_impact_graphdb(question: str) -> str:
 def _render_search_graphdb(question: str) -> str:
     rows = neo4j_client.search_requirement_text(question, limit=10)
     if not rows:
-        return P("No matching requirements found.", cls="text-gray-500")
-    items = [P(f"{len(rows)} matching requirements:", cls="text-sm text-gray-600 mb-2")]
+        return P("No matching requirements found.", cls="text-on-surface-variant")
+    items = [P(f"{len(rows)} matching requirements:", cls="text-sm text-on-surface-variant mb-2")]
     for r in rows:
         items.append(Div(
-            Span(f"{r['spec_id']} §{r['section']}", cls="font-mono text-xs text-blue-600"),
+            Span(f"{r['spec_id']} §{r['section']}", cls="font-mono text-xs text-primary"),
             P(r["text"][:200] + ("..." if len(r["text"]) > 200 else ""), cls="text-sm"),
             cls="border-l-4 border-blue-200 pl-3 mb-2",
         ))
@@ -165,7 +165,7 @@ def _render_search_graphdb(question: str) -> str:
 
 def _llm_wiki_view(question: str) -> str:
     if not question:
-        return P("Type a question and click Compare.", cls="text-gray-500 italic")
+        return P("Type a question and click Compare.", cls="text-on-surface-variant italic")
     return Div(
         Div(
             hx_get=f"/api/wiki/stream?q={question}",

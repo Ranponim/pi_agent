@@ -9,7 +9,7 @@ from datetime import datetime
 from pathlib import Path
 from dotenv import load_dotenv
 from fasthtml.common import (
-    fast_app, Body, Div, H1, H2, H3, P, A, Ul, Li, Head, Title,
+    fast_app, Body, Button, Div, H1, H2, H3, P, A, Ul, Li, Head, Title,
     Meta, Link, Script, Header, Main, Footer, Style, Span, Pre, Safe,
 )
 import httpx
@@ -34,12 +34,45 @@ if not NEO4J_PASSWORD:
 HDRS = (
     Meta(charset="utf-8"),
     Meta(name="viewport", content="width=device-width, initial-scale=1"),
-    Title("3GPP Dashboard"),
-    Script(src="https://cdn.tailwindcss.com"),
+    Title("3GPP NEURAL ENGINE"),
+    Link(rel="preconnect", href="https://fonts.googleapis.com"),
+    Link(rel="preconnect", href="https://fonts.gstatic.com", crossorigin=""),
+    Link(rel="stylesheet", href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"),
+    Link(rel="stylesheet", href="https://fonts.googleapis.com/icon?family=Material+Symbols+Outlined"),
     Link(rel="stylesheet", href="/css/tokens.css"),
+    Script("""
+      window.tailwind = window.tailwind || {};
+      window.tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              surface: 'var(--color-surface)',
+              'surface-bright': 'var(--color-surface-bright)',
+              'surface-container': 'var(--color-surface-container)',
+              'surface-container-high': 'var(--color-surface-container-high)',
+              'on-surface': 'var(--color-on-surface)',
+              'on-surface-variant': 'var(--color-on-surface-variant)',
+              primary: 'var(--color-primary)',
+              'on-primary': 'var(--color-on-primary)',
+              secondary: 'var(--color-secondary)',
+              tertiary: 'var(--color-tertiary)',
+              error: 'var(--color-error)',
+              outline: 'var(--color-outline)',
+              'outline-variant': 'var(--color-outline-variant)',
+            },
+            fontFamily: {
+              display: ['var(--font-display)'],
+              body: ['var(--font-body)'],
+              mono: ['var(--font-mono)'],
+            },
+          },
+        },
+      };
+    """),
+    Script(src="https://cdn.tailwindcss.com"),
     Script(src="https://unpkg.com/htmx.org@2.0.3"),
     Script(src="https://unpkg.com/htmx-ext-sse@2.2.2"),
-    Style("body { background: var(--color-surface-variant, #f1f3f4); }"),
+    Script(src="/js/stitch-init.js", defer=True),
 )
 
 app, rt = fast_app(hdrs=HDRS, static_path=str(PROJECT_ROOT / "dashboard" / "static"))
@@ -80,7 +113,7 @@ def spec_detail(spec_id: str):
         reqs = neo4j_client.get_spec_requirements(spec_id, limit=20)
         concepts = neo4j_client.get_spec_concepts(spec_id)
     except Exception as e:
-        return _layout("Error", H1("Error", cls="text-3xl font-bold"), P(str(e), cls="text-red-600"))
+        return _layout("Error", H1("Error", cls="text-3xl font-bold"), P(str(e), cls="text-error"))
     if not spec:
         return _layout("Not found", H1(f"Spec {spec_id} not found", cls="text-3xl font-bold"),
                        P("Check the URL or ingest the spec first."))
@@ -88,19 +121,19 @@ def spec_detail(spec_id: str):
         f"Spec {spec_id}",
         H1(f"{spec_id}: {spec['title']}", cls="text-3xl font-bold mb-2"),
         P(f"v{spec['version']} · {spec['section_count']} sections · {spec['concept_count']} concepts",
-          cls="text-gray-600 mb-6"),
+          cls="text-on-surface-variant mb-6"),
         Div(
-            P("JSON API: ", A(f"/api/specs/{spec_id}", href=f"/api/specs/{spec_id}", cls="font-mono text-sm text-blue-600"),
-              cls="text-xs text-gray-500 mb-4"),
+            P("JSON API: ", A(f"/api/specs/{spec_id}", href=f"/api/specs/{spec_id}", cls="font-mono text-sm text-primary"),
+              cls="text-xs text-on-surface-variant mb-4"),
             H2("Sections", cls="text-xl font-semibold mt-4 mb-2"),
             Ul(*[Li(f"{s['num']} — {s['title']}") for s in sections[:20]], cls="text-sm space-y-1 ml-4"),
             H2("Top requirements", cls="text-xl font-semibold mt-6 mb-2"),
             (Ul(*[Li(
-                Span(r["section"] + " · ", cls="font-mono text-xs text-blue-600"),
+                Span(r["section"] + " · ", cls="font-mono text-xs text-primary"),
                 r["text"][:150] + ("..." if len(r["text"]) > 150 else "")
-            ) for r in reqs], cls="space-y-1 ml-4 text-sm")) if reqs else P("No requirements.", cls="text-gray-500"),
+            ) for r in reqs], cls="space-y-1 ml-4 text-sm")) if reqs else P("No requirements.", cls="text-on-surface-variant"),
             H2("Concepts", cls="text-xl font-semibold mt-6 mb-2"),
-            (Ul(*[Li(Span(c["name"], cls="font-mono") + (f" — {c['definition'][:100]}" if c.get("definition") else "")) for c in concepts[:30]], cls="text-sm space-y-1 ml-4")) if concepts else P("No concepts.", cls="text-gray-500"),
+            (Ul(*[Li(Span(c["name"], cls="font-mono") + (f" — {c['definition'][:100]}" if c.get("definition") else "")) for c in concepts[:30]], cls="text-sm space-y-1 ml-4")) if concepts else P("No concepts.", cls="text-on-surface-variant"),
             cls="space-y-4",
         ),
     )
@@ -165,7 +198,7 @@ def concepts_list(q: str = ""):
         concepts = []
     items = [
         H1("Concepts", cls="text-3xl font-bold mb-2"),
-        P(f"{len(concepts)} concepts" + (f" matching {q!r}" if q else ""), cls="text-gray-600 mb-4"),
+        P(f"{len(concepts)} concepts" + (f" matching {q!r}" if q else ""), cls="text-on-surface-variant mb-4"),
         Form(
             Input(
                 type="text",
@@ -183,9 +216,9 @@ def concepts_list(q: str = ""):
         items.append(Ul(
             *[
                 Li(
-                    A(c["name"], href=f"/concepts/{c['name']}", cls="font-mono text-blue-600 font-semibold"),
+                    A(c["name"], href=f"/concepts/{c['name']}", cls="font-mono text-primary font-semibold"),
                     f" — defined in: {', '.join(c['defined_in'])}" if c.get("defined_in") else "",
-                    (P(c["definition"][:120] + ("..." if len(c["definition"]) > 120 else ""), cls="text-sm text-gray-600 ml-4") if c.get("definition") else ""),
+                    (P(c["definition"][:120] + ("..." if len(c["definition"]) > 120 else ""), cls="text-sm text-on-surface-variant ml-4") if c.get("definition") else ""),
                     cls="mb-3",
                 )
                 for c in concepts
@@ -193,7 +226,7 @@ def concepts_list(q: str = ""):
             cls="space-y-2",
         ))
     else:
-        items.append(P("No concepts found.", cls="text-gray-500 italic"))
+        items.append(P("No concepts found.", cls="text-on-surface-variant italic"))
     return _layout("Concepts", *items)
 
 
@@ -205,7 +238,7 @@ def concept_detail(name: str):
     try:
         c = neo4j_client.find_concept(name)
     except Exception as e:
-        return _layout("Error", H1("Error"), P(str(e), cls="text-red-600"))
+        return _layout("Error", H1("Error"), P(str(e), cls="text-error"))
     if not c:
         return _layout("Not found", H1(f"Concept '{name}' not found", cls="text-3xl font-bold"))
     return _layout(
@@ -261,15 +294,15 @@ def concepts_diff():
             {"lte": "36.331", "nr": "38.331"},
         )
     except Exception as e:
-        return _layout("Error", H1("Error"), P(str(e), cls="text-red-600"))
+        return _layout("Error", H1("Error"), P(str(e), cls="text-error"))
     items = [
         H1("Concept Diff: LTE 36.331 vs NR 38.331", cls="text-3xl font-bold mb-2"),
-        P(f"Shared: {len(shared)} · LTE-only: {len(lte_only)} · NR-only: {len(nr_only)}", cls="text-gray-600 mb-4"),
+        P(f"Shared: {len(shared)} · LTE-only: {len(lte_only)} · NR-only: {len(nr_only)}", cls="text-on-surface-variant mb-4"),
     ]
     if shared:
         items.append(Div(
             H2("Shared concepts (in both LTE RRC and NR RRC)", cls="text-xl font-semibold mt-4 mb-2"),
-            Ul(*[Li(A(c["name"], href=f"/concepts/{c['name']}", cls="font-mono text-blue-600")) for c in shared],
+            Ul(*[Li(A(c["name"], href=f"/concepts/{c['name']}", cls="font-mono text-primary")) for c in shared],
                cls="ml-4 space-y-1 grid grid-cols-3 gap-2"),
             cls="stitch-card mb-4",
         ))
@@ -277,7 +310,7 @@ def concepts_diff():
         items.append(Div(
             H2("LTE-only (in 36.331, not in 38.331)", cls="text-xl font-semibold mt-4 mb-2"),
             Ul(*[Li(
-                A(c["name"], href=f"/concepts/{c['name']}", cls="font-mono text-blue-600"),
+                A(c["name"], href=f"/concepts/{c['name']}", cls="font-mono text-primary"),
                 f" — {(c.get('definition') or '')[:100]}",
             ) for c in lte_only],
                cls="ml-4 space-y-1"),
@@ -287,7 +320,7 @@ def concepts_diff():
         items.append(Div(
             H2("NR-only (in 38.331, not in 36.331)", cls="text-xl font-semibold mt-4 mb-2"),
             Ul(*[Li(
-                A(c["name"], href=f"/concepts/{c['name']}", cls="font-mono text-blue-600"),
+                A(c["name"], href=f"/concepts/{c['name']}", cls="font-mono text-primary"),
                 f" — {(c.get('definition') or '')[:100]}",
             ) for c in nr_only],
                cls="ml-4 space-y-1"),
@@ -316,7 +349,7 @@ def concept_coverage():
             """
         )
     except Exception as e:
-        return _layout("Error", H1("Error"), P(str(e), cls="text-red-600"))
+        return _layout("Error", H1("Error"), P(str(e), cls="text-error"))
 
     total = len(concepts)
     well_defined = [c for c in concepts if (c["def_length"] or 0) >= 50]
@@ -325,7 +358,7 @@ def concept_coverage():
 
     items = [
         H1("Concept Coverage", cls="text-3xl font-bold mb-2"),
-        P(f"Quality assessment of {total} concepts in the graph.", cls="text-gray-600 mb-4"),
+        P(f"Quality assessment of {total} concepts in the graph.", cls="text-on-surface-variant mb-4"),
         Div(
             H2("Summary", cls="text-xl font-semibold mt-4 mb-2"),
             Ul(
@@ -341,7 +374,7 @@ def concept_coverage():
         items.append(H2("Sparse concepts (need better definitions)", cls="text-xl font-semibold mt-4 mb-2"))
         items.append(Ul(*[
             Li(
-                A(c["name"], href=f"/concepts/{c['name']}", cls="font-mono text-blue-600"),
+                A(c["name"], href=f"/concepts/{c['name']}", cls="font-mono text-primary"),
                 f" — {c['def_length']} chars, in {c['spec_count']} spec(s)",
                 cls="text-sm",
             ) for c in sparse[:20]
@@ -350,7 +383,7 @@ def concept_coverage():
         items.append(H2("Cross-spec concepts (defined in 2+ specs)", cls="text-xl font-semibold mt-4 mb-2"))
         items.append(Ul(*[
             Li(
-                A(c["name"], href=f"/concepts/{c['name']}", cls="font-mono text-blue-600 font-semibold"),
+                A(c["name"], href=f"/concepts/{c['name']}", cls="font-mono text-primary font-semibold"),
                 f" — in {c['spec_count']} specs ({c['def_length']} chars)",
                 cls="text-sm",
             ) for c in shared
@@ -379,22 +412,22 @@ def procedures_list():
         procs = []
     items = [
         H1("Procedures", cls="text-3xl font-bold mb-2"),
-        P(f"{len(procs)} procedures across 19 specs.", cls="text-gray-600 mb-4"),
+        P(f"{len(procs)} procedures across 19 specs.", cls="text-on-surface-variant mb-4"),
     ]
     if procs:
         items.append(Ul(*[
             Li(
-                A(p["id"], href=f"/procedures/{p['id']}", cls="font-mono text-blue-600 font-semibold"),
+                A(p["id"], href=f"/procedures/{p['id']}", cls="font-mono text-primary font-semibold"),
                 f" — {p['name']} (in ",
-                A(p["spec_id"], href=f"/specs/{p['spec_id']}", cls="font-mono text-blue-600"),
+                A(p["spec_id"], href=f"/specs/{p['spec_id']}", cls="font-mono text-primary"),
                 f" §{p['section_num']})",
-                (P(f"  Trigger: {p['trigger']}", cls="text-sm text-gray-600 ml-4") if p.get("trigger") else ""),
+                (P(f"  Trigger: {p['trigger']}", cls="text-sm text-on-surface-variant ml-4") if p.get("trigger") else ""),
                 cls="mb-2",
             )
             for p in procs
         ], cls="space-y-1"))
     else:
-        items.append(P("No procedures extracted. Re-run ingestion with procedures in source specs.", cls="text-gray-500 italic"))
+        items.append(P("No procedures extracted. Re-run ingestion with procedures in source specs.", cls="text-on-surface-variant italic"))
     return _layout("Procedures", *items)
 
 
@@ -421,31 +454,31 @@ def procedure_detail(proc_id: str):
             {"id": proc_id},
         )
     except Exception as e:
-        return _layout("Error", H1("Error"), P(str(e), cls="text-red-600"))
+        return _layout("Error", H1("Error"), P(str(e), cls="text-error"))
     if not rows:
         return _layout("Not found", H1(f"Procedure {proc_id} not found", cls="text-3xl font-bold"))
     p = rows[0]
     items = [
         H1(f"Procedure: {p['name']}", cls="text-3xl font-bold mb-2"),
-        P(f"id: {p['id']} · ", A(p['spec_id'], href=f"/specs/{p['spec_id']}", cls="font-mono text-blue-600"),
-          f" §{p['section_num']}", cls="text-gray-600 mb-4"),
+        P(f"id: {p['id']} · ", A(p['spec_id'], href=f"/specs/{p['spec_id']}", cls="font-mono text-primary"),
+          f" §{p['section_num']}", cls="text-on-surface-variant mb-4"),
     ]
     if p.get("trigger"):
         items.append(Div(
             H2("Trigger", cls="text-lg font-semibold mt-4 mb-1"),
-            P(p["trigger"], cls="text-gray-700"),
+            P(p["trigger"], cls="text-on-surface"),
             cls="stitch-card mb-4",
         ))
     if p.get("outcome"):
         items.append(Div(
             H2("Outcome", cls="text-lg font-semibold mt-4 mb-1"),
-            P(p["outcome"], cls="text-gray-700"),
+            P(p["outcome"], cls="text-on-surface"),
             cls="stitch-card mb-4",
         ))
     if p.get("section_title"):
         items.append(Div(
             H2("Defined in section", cls="text-lg font-semibold mt-4 mb-1"),
-            P(f"{p['spec_id']} §{p['section_num']}: {p['section_title']}", cls="text-sm text-gray-700"),
+            P(f"{p['spec_id']} §{p['section_num']}: {p['section_title']}", cls="text-sm text-on-surface"),
             cls="stitch-card mb-4",
         ))
     if p.get("requirements"):
@@ -455,7 +488,7 @@ def procedure_detail(proc_id: str):
     if p.get("concepts"):
         items.append(H2("Related concepts", cls="text-lg font-semibold mt-4 mb-2"))
         concept_links = ", ".join(
-            f'<a href="/concepts/{c}" class="font-mono text-blue-600">{c}</a>'
+            f'<a href="/concepts/{c}" class="font-mono text-primary">{c}</a>'
             for c in p["concepts"][:10]
         )
         items.append(P(Safe(concept_links), cls="text-sm ml-4"))
@@ -478,7 +511,7 @@ def impact(req_id: str):
     try:
         result = neo4j_client.impact_analysis(req_id, depth=3)
     except Exception as e:
-        return _layout("Error", H1("Error"), P(str(e), cls="text-red-600"))
+        return _layout("Error", H1("Error"), P(str(e), cls="text-error"))
     if not result.get("found"):
         return _layout("Not found", H1(f"Requirement {req_id} not found", cls="text-3xl font-bold"))
     nodes = [{"id": req_id, "label": req_id, "type": "requirement"}]
@@ -494,7 +527,7 @@ def impact(req_id: str):
         H1(f"Impact: {req_id}", cls="text-3xl font-bold mb-2"),
         P(result["text"], cls="italic mb-4"),
         P(f"Blast radius: {result['blast_radius']} requirements", cls="text-lg font-semibold mb-2"),
-        P(f"Graph: {len(nodes)} nodes, {len(edges)} edges", id="cy-stats", cls="text-sm text-gray-600 mb-4"),
+        P(f"Graph: {len(nodes)} nodes, {len(edges)} edges", id="cy-stats", cls="text-sm text-on-surface-variant mb-4"),
         Div(id="cy", cls="graph-container", style="height:500px;"),
         Div(id="node-info", cls="mt-4 stitch-card text-sm"),
         Script(f"window.IMPACT_DATA = {graph_data};"),
@@ -520,7 +553,7 @@ def graph_relationships():
             """
         )
     except Exception as e:
-        return _layout("Error", H1("Error"), P(str(e), cls="text-red-600"))
+        return _layout("Error", H1("Error"), P(str(e), cls="text-error"))
 
     nodes_set: set[str] = set()
     nodes = []
@@ -542,16 +575,16 @@ def graph_relationships():
 
     items = [
         H1("Spec Relationships Graph", cls="text-3xl font-bold mb-2"),
-        P("How 3GPP specs relate to each other: SUPERSEDES, EQUIVALENT_TO, DEPENDS_ON, INTRODUCES_CONCEPT.", cls="text-gray-600 mb-4"),
-        P(f"Graph: {len(nodes)} specs, {len(graph_edges)} relationships", id="cy-stats", cls="text-sm text-gray-600 mb-4"),
+        P("How 3GPP specs relate to each other: SUPERSEDES, EQUIVALENT_TO, DEPENDS_ON, INTRODUCES_CONCEPT.", cls="text-on-surface-variant mb-4"),
+        P(f"Graph: {len(nodes)} specs, {len(graph_edges)} relationships", id="cy-stats", cls="text-sm text-on-surface-variant mb-4"),
         Div(
             H2("Edges", cls="text-xl font-semibold mt-6 mb-2"),
             *[
                 Div(
-                    Span(e["source"], cls="font-mono text-sm text-blue-600"),
-                    Span(f" → {e['rel']} → ", cls="text-gray-500"),
-                    Span(e["target"], cls="font-mono text-sm text-blue-600"),
-                    (P(f"  {e['note']}", cls="text-xs text-gray-500 ml-2") if e.get("note") else ""),
+                    Span(e["source"], cls="font-mono text-sm text-primary"),
+                    Span(f" → {e['rel']} → ", cls="text-on-surface-variant"),
+                    Span(e["target"], cls="font-mono text-sm text-primary"),
+                    (P(f"  {e['note']}", cls="text-xs text-on-surface-variant ml-2") if e.get("note") else ""),
                     cls="ml-2 mb-1",
                 )
                 for e in edges
@@ -594,7 +627,7 @@ def graph_spec(spec_id: str):
             {"id": spec_id},
         )
     except Exception as e:
-        return _layout("Error", H1("Error"), P(str(e), cls="text-red-600"))
+        return _layout("Error", H1("Error"), P(str(e), cls="text-error"))
 
     nodes = [{"id": spec_id, "label": spec_id, "type": "spec"}]
     edges = []
@@ -610,19 +643,19 @@ def graph_spec(spec_id: str):
 
     items = [
         H1(f"Spec: {spec_id}", cls="text-3xl font-bold mb-2"),
-        P(f"{spec['title']} · v{spec['version']}", cls="text-gray-600 mb-4"),
-        P(f"Graph: {len(nodes)} specs, {len(edges)} relationships", cls="text-sm text-gray-600 mb-4"),
+        P(f"{spec['title']} · v{spec['version']}", cls="text-on-surface-variant mb-4"),
+        P(f"Graph: {len(nodes)} specs, {len(edges)} relationships", cls="text-sm text-on-surface-variant mb-4"),
         Div(
             H2("Incoming edges", cls="text-xl font-semibold mt-4 mb-2"),
             *[
                 Div(
-                    Span(e["source"], cls="font-mono text-sm text-blue-600"),
-                    Span(f" → {e['rel']} → ", cls="text-gray-500"),
+                    Span(e["source"], cls="font-mono text-sm text-primary"),
+                    Span(f" → {e['rel']} → ", cls="text-on-surface-variant"),
                     Span(spec_id, cls="font-mono text-sm font-semibold"),
-                    (P(f"  {e['note']}", cls="text-xs text-gray-500 ml-2") if e.get("note") else ""),
+                    (P(f"  {e['note']}", cls="text-xs text-on-surface-variant ml-2") if e.get("note") else ""),
                     cls="ml-2 mb-1",
                 ) for e in incoming
-            ] if incoming else [P("No incoming edges.", cls="text-gray-500 italic")],
+            ] if incoming else [P("No incoming edges.", cls="text-on-surface-variant italic")],
             cls="stitch-card mb-4",
         ),
         Div(
@@ -630,12 +663,12 @@ def graph_spec(spec_id: str):
             *[
                 Div(
                     Span(spec_id, cls="font-mono text-sm font-semibold"),
-                    Span(f" → {e['rel']} → ", cls="text-gray-500"),
-                    Span(e["target"], cls="font-mono text-sm text-blue-600"),
-                    (P(f"  {e['note']}", cls="text-xs text-gray-500 ml-2") if e.get("note") else ""),
+                    Span(f" → {e['rel']} → ", cls="text-on-surface-variant"),
+                    Span(e["target"], cls="font-mono text-sm text-primary"),
+                    (P(f"  {e['note']}", cls="text-xs text-on-surface-variant ml-2") if e.get("note") else ""),
                     cls="ml-2 mb-1",
                 ) for e in outgoing
-            ] if outgoing else [P("No outgoing edges.", cls="text-gray-500 italic")],
+            ] if outgoing else [P("No outgoing edges.", cls="text-on-surface-variant italic")],
             cls="stitch-card mb-4",
         ),
         H2("Visualization", cls="text-xl font-semibold mt-4 mb-2"),
@@ -659,7 +692,7 @@ def graph_spec(spec_id: str):
             """
         )
     except Exception as e:
-        return _layout("Error", H1("Error"), P(str(e), cls="text-red-600"))
+        return _layout("Error", H1("Error"), P(str(e), cls="text-error"))
 
     nodes_set: set[str] = set()
     nodes = []
@@ -681,16 +714,16 @@ def graph_spec(spec_id: str):
 
     items = [
         H1("Spec Relationships Graph", cls="text-3xl font-bold mb-2"),
-        P("How 3GPP specs relate to each other: SUPERSEDES, EQUIVALENT_TO, DEPENDS_ON, INTRODUCES_CONCEPT.", cls="text-gray-600 mb-4"),
-        P(f"Graph: {len(nodes)} specs, {len(graph_edges)} relationships", id="cy-stats", cls="text-sm text-gray-600 mb-4"),
+        P("How 3GPP specs relate to each other: SUPERSEDES, EQUIVALENT_TO, DEPENDS_ON, INTRODUCES_CONCEPT.", cls="text-on-surface-variant mb-4"),
+        P(f"Graph: {len(nodes)} specs, {len(graph_edges)} relationships", id="cy-stats", cls="text-sm text-on-surface-variant mb-4"),
         Div(
             H2("Edges", cls="text-xl font-semibold mt-6 mb-2"),
             *[
                 Div(
-                    Span(e["source"], cls="font-mono text-sm text-blue-600"),
-                    Span(f" → {e['rel']} → ", cls="text-gray-500"),
-                    Span(e["target"], cls="font-mono text-sm text-blue-600"),
-                    (P(f"  {e['note']}", cls="text-xs text-gray-500 ml-2") if e.get("note") else ""),
+                    Span(e["source"], cls="font-mono text-sm text-primary"),
+                    Span(f" → {e['rel']} → ", cls="text-on-surface-variant"),
+                    Span(e["target"], cls="font-mono text-sm text-primary"),
+                    (P(f"  {e['note']}", cls="text-xs text-on-surface-variant ml-2") if e.get("note") else ""),
                     cls="ml-2 mb-1",
                 )
                 for e in edges
@@ -742,7 +775,7 @@ def compare_specs_table():
                     )
                     stats[spec_id] = (row[0] if row else {"sections": 0, "reqs": 0, "procs": 0, "concepts": 0})
     except Exception as e:
-        return _layout("Error", H1("Error"), P(str(e), cls="text-red-600"))
+        return _layout("Error", H1("Error"), P(str(e), cls="text-error"))
     rows = []
     for layer, lte, nr in LAYER_PAIRS:
         l = stats.get(lte, {"sections": 0, "reqs": 0, "procs": 0, "concepts": 0})
@@ -752,7 +785,7 @@ def compare_specs_table():
         Tr(
             Th("Layer"), Th("LTE spec"), Th("LTE stats"),
             Th("NR spec"), Th("NR stats"),
-            cls="bg-gray-100",
+            cls="bg-surface-container",
         )
     ]
     for layer, lte, nr, l, n in rows:
@@ -760,16 +793,16 @@ def compare_specs_table():
         n_stats = f"{n['sections']}s · {n['reqs']}r · {n['procs']}p · {n['concepts']}c"
         table_rows.append(Tr(
             Td(layer, cls="font-semibold"),
-            Td(A(lte, href=f"/specs/{lte}", cls="font-mono text-blue-600")),
-            Td(l_stats, cls="text-sm text-gray-700"),
-            Td(A(nr, href=f"/specs/{nr}", cls="font-mono text-blue-600")),
-            Td(n_stats, cls="text-sm text-gray-700"),
+            Td(A(lte, href=f"/specs/{lte}", cls="font-mono text-primary")),
+            Td(l_stats, cls="text-sm text-on-surface"),
+            Td(A(nr, href=f"/specs/{nr}", cls="font-mono text-primary")),
+            Td(n_stats, cls="text-sm text-on-surface"),
         ))
     return _layout(
         "LTE vs NR",
         H1("LTE vs NR Spec Comparison", cls="text-3xl font-bold mb-2"),
-        P("Side-by-side counts per layer. Each cell shows sections (s), requirements (r), procedures (p), concepts (c).", cls="text-gray-600 mb-4"),
-        P("Click a spec ID to see its detail page.", cls="text-sm text-gray-500 mb-4"),
+        P("Side-by-side counts per layer. Each cell shows sections (s), requirements (r), procedures (p), concepts (c).", cls="text-on-surface-variant mb-4"),
+        P("Click a spec ID to see its detail page.", cls="text-sm text-on-surface-variant mb-4"),
         Div(
             Table(*table_rows, cls="w-full border-collapse"),
             cls="stitch-card overflow-x-auto",
@@ -825,22 +858,22 @@ def layers():
             rows.append((layer, lte, nr, {"sections": 0, "reqs": 0, "concepts": 0}, {"sections": 0, "reqs": 0, "concepts": 0}))
     items = [
         H1("Layer Summary", cls="text-3xl font-bold mb-2"),
-        P("Each 3GPP layer has a pair of specs (LTE / NR). Click to drill in.", cls="text-gray-600 mb-4"),
+        P("Each 3GPP layer has a pair of specs (LTE / NR). Click to drill in.", cls="text-on-surface-variant mb-4"),
     ]
     cards = []
     for layer, lte, nr, l, n in rows:
         cards.append(Div(
             H2(layer, cls="text-xl font-semibold mb-2"),
             Div(
-                Span("LTE: ", cls="text-sm text-gray-600"),
-                A(lte, href=f"/specs/{lte}", cls="font-mono text-blue-600 font-semibold"),
-                Span(f"  ({l['sections']}s · {l['reqs']}r · {l['concepts']}c)", cls="text-sm text-gray-500"),
+                Span("LTE: ", cls="text-sm text-on-surface-variant"),
+                A(lte, href=f"/specs/{lte}", cls="font-mono text-primary font-semibold"),
+                Span(f"  ({l['sections']}s · {l['reqs']}r · {l['concepts']}c)", cls="text-sm text-on-surface-variant"),
                 cls="mb-1",
             ),
             Div(
-                Span("NR: ", cls="text-sm text-gray-600"),
-                A(nr, href=f"/specs/{nr}", cls="font-mono text-blue-600 font-semibold"),
-                Span(f"  ({n['sections']}s · {n['reqs']}r · {n['concepts']}c)", cls="text-sm text-gray-500"),
+                Span("NR: ", cls="text-sm text-on-surface-variant"),
+                A(nr, href=f"/specs/{nr}", cls="font-mono text-primary font-semibold"),
+                Span(f"  ({n['sections']}s · {n['reqs']}r · {n['concepts']}c)", cls="text-sm text-on-surface-variant"),
                 cls="mb-1",
             ),
             cls="stitch-card mb-4 p-4",
@@ -872,7 +905,7 @@ def cypher_library():
         queries.append("\n".join(current).strip())
     items = [
         H1("Cypher Query Library", cls="text-3xl font-bold mb-2"),
-        P(f"{len(queries)} demo queries in ingestion/cypher/99_queries.cypher — copy-pasteable into Neo4j Browser.", cls="text-gray-600 mb-4"),
+        P(f"{len(queries)} demo queries in ingestion/cypher/99_queries.cypher — copy-pasteable into Neo4j Browser.", cls="text-on-surface-variant mb-4"),
     ]
     for i, q in enumerate(queries, 1):
         title_line = next((l for l in q.split("\n") if l.startswith("// ─")), q.split("\n")[0])
@@ -908,12 +941,12 @@ def release_notes():
     ]
     items = [
         H1("Release Notes", cls="text-3xl font-bold mb-4"),
-        P("From v0 (scaffolding) to v12 (production-shape) — 1 day of development.", cls="text-gray-600 mb-6"),
+        P("From v0 (scaffolding) to v12 (production-shape) — 1 day of development.", cls="text-on-surface-variant mb-6"),
         Div(
             *[
                 Div(
                     H2(f"{ver} — {title}", cls="text-lg font-semibold mt-4 mb-1"),
-                    P(detail, cls="text-sm text-gray-700 ml-2"),
+                    P(detail, cls="text-sm text-on-surface ml-2"),
                     cls="mb-3 border-l-4 border-blue-200 pl-3",
                 )
                 for ver, title, detail in versions
@@ -995,12 +1028,12 @@ def sitemap_html():
     ]
     items = [
         H1("Sitemap (HTML)", cls="text-3xl font-bold mb-2"),
-        P("Visual sitemap of all 48+ routes on the dashboard. For machine-readable version, see ", A("/sitemap", href="/sitemap", cls="text-blue-600"), ".", cls="text-gray-600 mb-4"),
+        P("Visual sitemap of all 48+ routes on the dashboard. For machine-readable version, see ", A("/sitemap", href="/sitemap", cls="text-primary"), ".", cls="text-on-surface-variant mb-4"),
     ]
     for section_name, paths in sections:
         items.append(Div(
             H2(section_name, cls="text-xl font-semibold mt-4 mb-2"),
-            Ul(*[Li(A(p, href=p, cls="font-mono text-sm text-blue-600")) for p in paths], cls="ml-4 space-y-1 grid grid-cols-3 gap-1"),
+            Ul(*[Li(A(p, href=p, cls="font-mono text-sm text-primary")) for p in paths], cls="ml-4 space-y-1 grid grid-cols-3 gap-1"),
             cls="stitch-card mb-4 p-4",
         ))
     return _layout("Sitemap", *items)
@@ -1313,7 +1346,7 @@ def wiki_index():
         grouped[sub] = pages
     items = [
         H1("Wiki Navigator", cls="text-3xl font-bold mb-2"),
-        P(f"{sum(len(p) for p in grouped.values())} wiki pages across {len(grouped)} categories.", cls="text-gray-600 mb-4"),
+        P(f"{sum(len(p) for p in grouped.values())} wiki pages across {len(grouped)} categories.", cls="text-on-surface-variant mb-4"),
     ]
     for sub, pages in grouped.items():
         if not pages:
@@ -1322,8 +1355,8 @@ def wiki_index():
             H2(f"{sub.title()} ({len(pages)})", cls="text-xl font-semibold mt-4 mb-2"),
             Ul(*[
                 Li(
-                    A(p.title or p.path.stem, href=f"/wiki/{sub}/{p.path.stem}", cls="text-blue-600 font-mono"),
-                    Span(f"  — {p.frontmatter.get('type', '?')}", cls="text-xs text-gray-500"),
+                    A(p.title or p.path.stem, href=f"/wiki/{sub}/{p.path.stem}", cls="text-primary font-mono"),
+                    Span(f"  — {p.frontmatter.get('type', '?')}", cls="text-xs text-on-surface-variant"),
                     cls="text-sm",
                 ) for p in sorted(pages, key=lambda x: x.path.stem)
             ], cls="ml-4 space-y-1 grid grid-cols-2 gap-1"),
@@ -1350,7 +1383,7 @@ def simple_markdown_to_html(md: str) -> str:
                 out.append("</code></pre>")
                 in_code = False
             else:
-                out.append("<pre class=\"bg-gray-100 p-3 rounded overflow-x-auto\"><code>")
+                out.append("<pre class=\"bg-surface-container p-3 rounded overflow-x-auto\"><code>")
                 in_code = True
             continue
         if in_code:
@@ -1369,7 +1402,7 @@ def simple_markdown_to_html(md: str) -> str:
             content = re.sub(r"^[-*+]\s+", "", line)
             content = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", content)
             content = re.sub(r"\*(.+?)\*", r"<em>\1</em>", content)
-            content = re.sub(r"`([^`]+)`", r"<code class=\"bg-gray-100 px-1 rounded\">\1</code>", content)
+            content = re.sub(r"`([^`]+)`", r"<code class=\"bg-surface-container px-1 rounded\">\1</code>", content)
             out.append(f"<li>{content}</li>")
             continue
         else:
@@ -1382,11 +1415,11 @@ def simple_markdown_to_html(md: str) -> str:
         text = line
         text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
         text = re.sub(r"\*(.+?)\*", r"<em>\1</em>", text)
-        text = re.sub(r"`([^`]+)`", r"<code class=\"bg-gray-100 px-1 rounded\">\1</code>", text)
+        text = re.sub(r"`([^`]+)`", r"<code class=\"bg-surface-container px-1 rounded\">\1</code>", text)
         text = re.sub(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]",
-                     lambda m: f'<a href="/wiki/{m.group(1).replace(":", "/") if "/" not in m.group(1) else m.group(1)}" class="text-blue-600 underline">{m.group(2) or m.group(1)}</a>',
+                     lambda m: f'<a href="/wiki/{m.group(1).replace(":", "/") if "/" not in m.group(1) else m.group(1)}" class="text-primary underline">{m.group(2) or m.group(1)}</a>',
                      text)
-        text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2" class="text-blue-600 underline">\1</a>', text)
+        text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2" class="text-primary underline">\1</a>', text)
         out.append(f"<p class=\"my-2\">{text}</p>")
     if in_list:
         out.append("</ul>")
@@ -1415,14 +1448,14 @@ def wiki_view(path: str):
     fm = page.frontmatter if page else {}
     items = [
         H1(title, cls="text-3xl font-bold mb-2"),
-        P(f"Path: llm-wiki/{path} · Source: ", A("raw", href=f"/api/wiki/file?path={target.relative_to(wiki_root)}", cls="font-mono text-blue-600 text-sm"),
-          cls="text-sm text-gray-500 mb-4"),
+        P(f"Path: llm-wiki/{path} · Source: ", A("raw", href=f"/api/wiki/file?path={target.relative_to(wiki_root)}", cls="font-mono text-primary text-sm"),
+          cls="text-sm text-on-surface-variant mb-4"),
     ]
     if fm:
         items.append(Div(
             *[
-                P(f"  • {k}: ", Safe(f'<code class="bg-gray-100 px-1 rounded">{v}</code>'),
-                  cls="text-sm text-gray-600")
+                P(f"  • {k}: ", Safe(f'<code class="bg-surface-container px-1 rounded">{v}</code>'),
+                  cls="text-sm text-on-surface-variant")
                 for k, v in fm.items()
             ],
             cls="stitch-card mb-4 p-3",
@@ -1577,4 +1610,102 @@ if __name__ == "__main__":
         port=DASHBOARD_PORT,
         reload=True,
         reload_dirs=[str(PROJECT_ROOT)],
+    )
+
+
+@rt("/api/deploy")
+def deploy_page():
+    """DEPLOY NEW NODE confirmation page."""
+    from dashboard.routes.pages import _layout
+    return _layout(
+        "Deploy",
+        Div(
+            Span("DEPLOY", cls="label-caps text-primary"),
+            H1("Deploy New Node", cls="text-display-md font-display font-semibold text-on-surface mt-2"),
+            P(
+                "Run the full ingestion pipeline. This will re-process all .docx files in ",
+                Span("raw/{36,37,38}-series/", cls="font-mono text-sm text-primary"),
+                " into Neo4j and the LLM wiki.",
+                cls="text-on-surface-variant mt-3 max-w-2xl",
+            ),
+            cls="mb-6",
+        ),
+        Div(
+            H3("Steps performed", cls="font-display text-lg font-semibold text-on-surface mb-3"),
+            Ul(
+                Li(Span("convert_3gpp.py", cls="font-mono text-sm text-primary"), " — .docx → .md (pandoc)"),
+                Li(Span("parse_spec.py", cls="font-mono text-sm text-primary"), " — .md → structured JSON"),
+                Li(Span("ingest_graphdb.py", cls="font-mono text-sm text-primary"), " — JSON → Neo4j"),
+                Li(Span("ingest_wiki.py", cls="font-mono text-sm text-primary"), " — JSON + LLM → llm-wiki/"),
+                cls="flex flex-col gap-2 text-on-surface",
+            ),
+            Div(
+                Span("Estimated time: 5-30 minutes (LLM-bound)", cls="font-mono text-xs text-on-surface-variant"),
+                cls="mt-4 pt-3 border-t border-outline-variant",
+            ),
+            cls="glass-card p-6 mb-6",
+        ),
+        Div(
+            Div(
+                A("CANCEL", href="/", cls="stitch-button stitch-button-ghost"),
+                Button(
+                    Span("DEPLOY", cls="font-mono text-xs font-semibold tracking-wider"),
+                    type="button",
+                    onclick="startDeploy()",
+                    cls="stitch-button stitch-button-primary",
+                ),
+                cls="flex gap-3",
+            ),
+            Div(
+                Span("DEPLOY OUTPUT", cls="label-caps text-on-surface-variant"),
+                Div(
+                    id="deploy-output",
+                    cls="mt-2 p-4 bg-black/60 rounded-lg font-mono text-xs text-on-surface min-h-[200px] max-h-96 overflow-y-auto",
+                ),
+                cls="mt-6",
+            ),
+        ),
+    )
+
+
+@rt("/api/deploy/run", methods=["POST"])
+async def deploy_run():
+    """SSE stream of real_data_setup.sh output."""
+    import asyncio
+    from starlette.responses import StreamingResponse
+    script = PROJECT_ROOT / "scripts" / "real_data_setup.sh"
+    if not script.is_file():
+        return {"error": f"{script} not found"}
+
+    async def stream():
+        try:
+            proc = await asyncio.create_subprocess_exec(
+                "bash", str(script),
+                stdout=asyncio.subprocess.PIPE,
+                stderr=asyncio.subprocess.STDOUT,
+                cwd=str(PROJECT_ROOT),
+            )
+            yield f"event: deploy-start\ndata: <div class='text-primary font-mono text-xs'>[deploy] started PID {proc.pid}</div>\n\n"
+            async for line in proc.stdout:
+                chunk = line.decode("utf-8", errors="replace").rstrip()
+                safe = chunk.replace("<", "&lt;").replace(">", "&gt;")
+                color = "text-on-surface-variant"
+                if "✅" in chunk or "OK" in chunk:
+                    color = "text-tertiary"
+                elif "❌" in chunk or "ERR" in chunk:
+                    color = "text-error"
+                elif "⚠️" in chunk or "WARN" in chunk:
+                    color = "text-secondary"
+                elif "[" in chunk:
+                    color = "text-primary"
+                yield f"event: message\ndata: <div class='{color} font-mono text-xs'>{safe}</div>\n\n"
+            rc = await proc.wait()
+            yield f"event: deploy-end\ndata: <div class='text-on-surface font-mono text-xs font-semibold'>[deploy] exit code: {rc}</div>\n\n"
+        except Exception as e:
+            yield f"event: error\ndata: <div class='text-error font-mono text-xs'>[deploy-error] {e}</div>\n\n"
+
+    return StreamingResponse(
+        stream(),
+        media_type="text/event-stream",
+        headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"},
     )

@@ -1,229 +1,347 @@
-/* Stitch Design Tokens — Google Material 3-aligned
- * Extracted from https://stitch.withgoogle.com/projects/13016609926857402628
- * Applied as CSS custom properties for use across the dashboard.
+/* 3GPP NEURAL ENGINE — Stitch "Clinical Futurity" Tokens
+ * Dark theme: obsidian surfaces + neon cyan + electric purple + emerald
+ * Reference: https://stitch.withgoogle.com/projects/13016609926857402628
  */
 
 :root {
-  /* ─── Color: Primary ─────────────────────────────────────── */
-  --color-primary: #1a73e8;
-  --color-on-primary: #ffffff;
-  --color-primary-container: #d3e3fd;
-  --color-on-primary-container: #001c38;
+  /* ─── Surfaces (obsidian ladder) ─────────────────────────── */
+  --color-surface:              #0f131d;
+  --color-surface-dim:          #0a0e18;
+  --color-surface-bright:       #181d28;
+  --color-surface-container-lowest:  #0a0e18;
+  --color-surface-container-low:     #161a25;
+  --color-surface-container:         #1a1f2c;
+  --color-surface-container-high:    #232838;
+  --color-surface-container-highest: #313540;
+  --color-on-surface:           #d9dde7;
+  --color-on-surface-variant:   #9aa0b0;
 
-  /* ─── Color: Secondary ───────────────────────────────────── */
-  --color-secondary: #5f6368;
-  --color-on-secondary: #ffffff;
-  --color-secondary-container: #e1e3e1;
-  --color-on-secondary-container: #1e1f24;
+  /* ─── Primary: neon cyan ─────────────────────────────────── */
+  --color-primary:              #00f0ff;
+  --color-on-primary:           #003640;
+  --color-primary-container:    #006874;
+  --color-on-primary-container: #dbfcff;
+  --color-primary-fixed:        #7df4ff;
+  --color-primary-fixed-dim:    #00dbe9;
 
-  /* ─── Color: Surface (background) ───────────────────────── */
-  --color-surface: #ffffff;
-  --color-on-surface: #202124;
-  --color-surface-variant: #f1f3f4;
-  --color-on-surface-variant: #5f6368;
-  --color-surface-container: #fafbfc;
-  --color-surface-container-high: #ffffff;
+  /* ─── Secondary: electric purple (LLM/wiki) ──────────────── */
+  --color-secondary:            #cf5cff;
+  --color-on-secondary:         #3f0066;
+  --color-secondary-container:  #5a148f;
+  --color-on-secondary-container: #ecb2ff;
 
-  /* ─── Color: Status ──────────────────────────────────────── */
-  --color-error: #d93025;
-  --color-on-error: #ffffff;
-  --color-warning: #f9ab00;
-  --color-success: #1e8e3e;
-  --color-info: #1a73e8;
+  /* ─── Tertiary: emerald (success/synced) ─────────────────── */
+  --color-tertiary:             #00fa64;
+  --color-on-tertiary:          #003915;
+  --color-tertiary-container:   #005323;
+  --color-on-tertiary-container: #dbffd7;
+  --color-tertiary-fixed-dim:   #00e55b;
 
-  /* ─── Color: Outline ─────────────────────────────────────── */
-  --color-outline: #dadce0;
-  --color-outline-variant: #e8eaed;
+  /* ─── Error ──────────────────────────────────────────────── */
+  --color-error:                #ffb4ab;
+  --color-on-error:             #690005;
+  --color-error-container:      #93000a;
+  --color-on-error-container:   #ffdad6;
+
+  /* ─── Outlines ───────────────────────────────────────────── */
+  --color-outline:              #404756;
+  --color-outline-variant:      #2a2f3d;
+
+  /* ─── Status (log levels) ────────────────────────────────── */
+  --color-info:                 #00f0ff;
+  --color-warn:                 #ffb4ab;
+  --color-success:              #00fa64;
+  --color-exec:                 #cf5cff;
+
+  /* ─── Glass layers ───────────────────────────────────────── */
+  --glass-panel-bg:             rgba(255, 255, 255, 0.03);
+  --glass-panel-blur:           20px;
+  --glass-card-bg:              rgba(38, 42, 53, 0.4);
+  --glass-card-blur:            10px;
+  --glass-card-highlight:       rgba(255, 255, 255, 0.06);
+  --glass-topnav-bg:            rgba(15, 19, 29, 0.7);
+  --glass-topnav-blur:          24px;
+
+  /* ─── Grid background ────────────────────────────────────── */
+  --grid-color-arch:            rgba(255, 255, 255, 0.025);
+  --grid-color-data:            rgba(255, 255, 255, 0.04);
+  --grid-size-arch:             40px;
+  --grid-size-data:             20px;
 
   /* ─── Typography ─────────────────────────────────────────── */
-  --font-display: 'Google Sans', 'Inter', system-ui, -apple-system, sans-serif;
-  --font-body: 'Roboto', 'Inter', system-ui, -apple-system, sans-serif;
-  --font-mono: 'Roboto Mono', 'JetBrains Mono', 'Courier New', monospace;
+  --font-display:               'Inter', system-ui, -apple-system, sans-serif;
+  --font-body:                  'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono:                  'JetBrains Mono', 'Courier New', monospace;
+  --font-icon:                  'Material Symbols Outlined';
 
-  /* Type scale (Material 3-aligned) */
-  --text-display-large: 57px;
-  --text-display-medium: 45px;
-  --text-display-small: 36px;
-  --text-headline-large: 32px;
-  --text-headline-medium: 28px;
-  --text-headline-small: 24px;
-  --text-title-large: 22px;
-  --text-title-medium: 16px;
-  --text-title-small: 14px;
-  --text-body-large: 16px;
-  --text-body-medium: 14px;
-  --text-body-small: 12px;
-  --text-label-large: 14px;
-  --text-label-medium: 12px;
-  --text-label-small: 11px;
+  /* ─── Spacing (4px baseline) ──────────────────────────────── */
+  --unit:                       4px;
+  --gutter:                     16px;
+  --margin-mobile:              16px;
+  --margin-desktop:             32px;
 
-  /* ─── Spacing (4dp grid) ─────────────────────────────────── */
-  --space-1: 4px;
-  --space-2: 8px;
-  --space-3: 12px;
-  --space-4: 16px;
-  --space-5: 20px;
-  --space-6: 24px;
-  --space-8: 32px;
-  --space-10: 40px;
-  --space-12: 48px;
-  --space-16: 64px;
-  --space-20: 80px;
-  --space-24: 96px;
+  /* ─── Radii ──────────────────────────────────────────────── */
+  --radius-xs:                  2px;
+  --radius-sm:                  4px;
+  --radius-md:                  6px;
+  --radius-lg:                  8px;
+  --radius-xl:                  12px;
+  --radius-full:                9999px;
 
-  /* ─── Radius ─────────────────────────────────────────────── */
-  --radius-sm: 4px;
-  --radius-md: 8px;
-  --radius-lg: 16px;
-  --radius-xl: 24px;
-  --radius-full: 9999px;
-
-  /* ─── Elevation (shadows) ────────────────────────────────── */
-  --elevation-0: none;
-  --elevation-1: 0 1px 2px rgba(60, 64, 67, 0.1), 0 1px 3px rgba(60, 64, 67, 0.05);
-  --elevation-2: 0 1px 2px rgba(60, 64, 67, 0.1), 0 2px 6px rgba(60, 64, 67, 0.08);
-  --elevation-3: 0 1px 3px rgba(60, 64, 67, 0.12), 0 4px 8px rgba(60, 64, 67, 0.08);
-  --elevation-4: 0 2px 3px rgba(60, 64, 67, 0.12), 0 6px 10px rgba(60, 64, 67, 0.10);
-
-  /* ─── Motion ─────────────────────────────────────────────── */
-  --motion-fast: 150ms;
-  --motion-medium: 250ms;
-  --motion-slow: 400ms;
-  --easing-standard: cubic-bezier(0.4, 0.0, 0.2, 1);
-  --easing-emphasized: cubic-bezier(0.2, 0.0, 0, 1);
+  /* ─── Z-index ────────────────────────────────────────────── */
+  --z-bg:                       0;
+  --z-data:                     10;
+  --z-float:                    20;
+  --z-overlay:                  30;
 }
 
-/* ─── Base resets ──────────────────────────────────────────── */
-* {
-  box-sizing: border-box;
+/* ─── Base reset ─────────────────────────────────────────── */
+* { box-sizing: border-box; }
+
+html, body {
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 20px;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  margin: 0;
-  font-family: var(--font-body);
-  font-size: var(--text-body-large);
-  line-height: 1.5;
-  color: var(--color-on-surface);
-  background: var(--color-surface-variant);
-  -webkit-font-smoothing: antialiased;
+  background-image:
+    linear-gradient(to right, var(--grid-color-arch) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-color-arch) 1px, transparent 1px);
+  background-size: var(--grid-size-arch) var(--grid-size-arch);
+  background-attachment: fixed;
+  min-height: 100vh;
 }
 
+/* ─── Typography utilities ───────────────────────────────── */
+.font-display { font-family: var(--font-display); }
+.font-mono    { font-family: var(--font-mono); }
+
+code, pre, .font-mono, .text-code-md, .text-code-sm {
+  font-family: var(--font-mono);
+  font-feature-settings: "liga" 0, "calt" 0;
+}
+
+.label-caps {
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* ─── Glass primitives ───────────────────────────────────── */
+.glass-panel {
+  background: var(--glass-panel-bg);
+  backdrop-filter: blur(var(--glass-panel-blur));
+  -webkit-backdrop-filter: blur(var(--glass-panel-blur));
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-xl);
+}
+
+.glass-card {
+  background: var(--glass-card-bg);
+  backdrop-filter: blur(var(--glass-card-blur));
+  -webkit-backdrop-filter: blur(var(--glass-card-blur));
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-xl);
+  box-shadow: inset 0 1px 0 0 var(--glass-card-highlight);
+  transition: border-color 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.glass-card:hover { border-color: var(--color-outline); }
+
+.glass-topnav {
+  background: var(--glass-topnav-bg);
+  backdrop-filter: blur(var(--glass-topnav-blur));
+  -webkit-backdrop-filter: blur(var(--glass-topnav-blur));
+  border-bottom: 1px solid var(--color-outline-variant);
+  box-shadow: 0 0 15px rgba(0, 219, 233, 0.1);
+}
+
+/* ─── Pulse glow (signature) ──────────────────────────────── */
+.pulse-glow { box-shadow: 0 0 15px rgba(0, 240, 255, 0.15); }
+.glow-active { box-shadow: 0 0 15px rgba(0, 240, 255, 0.3); }
+
+/* ─── Stitch primitives (used in main.py) ────────────────── */
+.stitch-card {
+  background: var(--glass-card-bg);
+  backdrop-filter: blur(var(--glass-card-blur));
+  -webkit-backdrop-filter: blur(var(--glass-card-blur));
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  box-shadow: inset 0 1px 0 0 var(--glass-card-highlight);
+}
+
+.stitch-button {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 10px 20px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-primary);
+  background: transparent; color: var(--color-primary);
+  font: 500 14px/20px var(--font-body);
+  cursor: pointer;
+  transition: all 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  text-decoration: none;
+}
+.stitch-button:hover { background: var(--color-primary-container); color: var(--color-on-primary-container); }
+.stitch-button-primary { background: var(--color-primary); color: var(--color-on-primary); border-color: var(--color-primary); }
+.stitch-button-primary:hover { background: #00c4d2; color: var(--color-on-primary); }
+.stitch-button-ghost { border-color: transparent; color: var(--color-on-surface); }
+.stitch-button-ghost:hover { background: var(--glass-panel-bg); }
+
+.stitch-button-secondary {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-outline-variant);
+  background: transparent; color: var(--color-on-surface-variant);
+  font: 500 13px/18px var(--font-body);
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.stitch-button-secondary:hover { border-color: var(--color-primary); color: var(--color-primary); background: var(--color-primary-container); color: var(--color-on-primary-container); }
+
+.stitch-chip {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  font: 500 11px/16px var(--font-mono);
+  letter-spacing: 0.05em;
+  text-decoration: none;
+}
+.stitch-chip-cybersec { background: var(--color-primary-container); color: var(--color-on-primary-container); }
+.stitch-chip-synced   { background: var(--color-tertiary-container); color: var(--color-on-tertiary-container); }
+.stitch-chip-pending  { background: var(--color-secondary-container); color: var(--color-on-secondary-container); }
+.stitch-chip-neutral  { background: var(--color-surface-container-high); color: var(--color-on-surface-variant); border: 1px solid var(--color-outline-variant); }
+.stitch-chip-error    { background: var(--color-error-container); color: var(--color-on-error-container); }
+
+/* ─── Inline code (used by simple_markdown_to_html) ──────── */
+code {
+  background: var(--color-surface-container);
+  color: var(--color-primary);
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  font-size: 0.9em;
+  font-family: var(--font-mono);
+}
+pre {
+  background: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--color-on-surface);
+}
+pre code { background: transparent; padding: 0; color: var(--color-on-surface); }
+
+/* ─── llm-stream (used by /api/wiki/stream SSE) ──────────── */
+.llm-stream {
+  font-family: var(--font-body);
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  color: var(--color-on-surface);
+  line-height: 1.6;
+}
+.llm-stream.loading { opacity: 0.7; }
+.llm-stream.loading::after { content: "▍"; animation: blink 1s steps(1) infinite; color: var(--color-primary); }
+@keyframes blink { 50% { opacity: 0; } }
+
+/* ─── Headings (markdown + page) ─────────────────────────── */
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display);
-  font-weight: 500;
-  margin: 0 0 var(--space-3) 0;
+  color: var(--color-on-surface);
+  font-weight: 600;
+  margin: 0 0 12px 0;
 }
-
-h1 { font-size: var(--text-headline-large); }
-h2 { font-size: var(--text-headline-small); }
-h3 { font-size: var(--text-title-large); }
-
-code, pre {
-  font-family: var(--font-mono);
-  font-size: var(--text-body-small);
-}
+h1 { font-size: 32px; line-height: 40px; }
+h2 { font-size: 24px; line-height: 32px; }
+h3 { font-size: 18px; line-height: 24px; }
+h4 { font-size: 16px; line-height: 24px; }
 
 a {
   color: var(--color-primary);
   text-decoration: none;
+  transition: color 150ms;
+}
+a:hover { color: var(--color-primary-fixed); text-decoration: underline; }
+
+/* ─── Tables ─────────────────────────────────────────────── */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13px;
+}
+thead {
+  background: var(--color-surface-container-low);
+}
+th, td {
+  text-align: left;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--color-outline-variant);
+  color: var(--color-on-surface);
+}
+th {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-on-surface-variant);
 }
 
-a:hover {
-  text-decoration: underline;
-}
-
-/* ─── Component patterns ───────────────────────────────────── */
-.stitch-card {
-  background: var(--color-surface);
-  border-radius: var(--radius-lg);
-  padding: var(--space-6);
-  box-shadow: var(--elevation-1);
-  transition: box-shadow var(--motion-fast) var(--easing-standard);
-}
-
-.stitch-card:hover {
-  box-shadow: var(--elevation-2);
-}
-
-.stitch-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: var(--space-3) var(--space-6);
-  border-radius: var(--radius-full);
-  border: none;
-  font-family: var(--font-label-large);
-  font-weight: 500;
-  font-size: var(--text-label-large);
-  cursor: pointer;
-  background: var(--color-primary);
-  color: var(--color-on-primary);
-  transition: background var(--motion-fast) var(--easing-standard);
-}
-
-.stitch-button:hover {
-  background: #1765c8;
-}
-
-.stitch-button-secondary {
-  background: transparent;
-  color: var(--color-primary);
-  border: 1px solid var(--color-outline);
-}
-
-.stitch-button-secondary:hover {
-  background: var(--color-primary-container);
-}
-
-.stitch-chip {
-  display: inline-block;
-  padding: var(--space-1) var(--space-3);
+/* ─── Form controls ───────────────────────────────────────── */
+input, textarea, select {
+  background: var(--color-surface-container-low);
+  border: 1px solid var(--color-outline-variant);
   border-radius: var(--radius-sm);
-  background: var(--color-secondary-container);
-  color: var(--color-on-secondary-container);
-  font-size: var(--text-label-small);
-  font-weight: 500;
+  color: var(--color-on-surface);
+  padding: 8px 12px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  outline: none;
+  transition: all 150ms;
+}
+input:focus, textarea:focus, select:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 10px rgba(0, 240, 255, 0.2);
 }
 
-/* ─── Two-column compare layout ────────────────────────────── */
+/* ─── Scrollbar (subtle, dark) ───────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgba(185, 202, 203, 0.3);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover { background: rgba(0, 240, 255, 0.5); }
+
+/* ─── Graph container ────────────────────────────────────── */
+.graph-container {
+  background: var(--color-surface-container-low);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-lg);
+  min-height: 500px;
+  position: relative;
+}
+
+/* ─── Compare grid (two-pane) ────────────────────────────── */
 .compare-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: var(--space-4);
+  gap: var(--gutter);
 }
-
 @media (max-width: 768px) {
-  .compare-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-/* ─── Streaming LLM response area ──────────────────────────── */
-.llm-stream {
-  font-family: var(--font-body);
-  font-size: var(--text-body-large);
-  line-height: 1.7;
-  white-space: pre-wrap;
-  word-wrap: break-word;
-}
-
-.llm-stream.loading {
-  opacity: 0.6;
-}
-
-.llm-stream.loading::after {
-  content: "▍";
-  animation: blink 1s steps(1) infinite;
-}
-
-@keyframes blink {
-  50% { opacity: 0; }
-}
-
-/* ─── Graph viz container ─────────────────────────────────── */
-.graph-container {
-  background: var(--color-surface);
-  border-radius: var(--radius-lg);
-  min-height: 500px;
-  border: 1px solid var(--color-outline-variant);
+  .compare-grid { grid-template-columns: 1fr; }
 }
